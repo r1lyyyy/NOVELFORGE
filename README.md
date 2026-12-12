@@ -243,7 +243,21 @@ NOVELFORGE/
 
 ## Roadmap
 
-No dates, no promises — direction and community feedback welcome:
+No dates, no promises — direction and community feedback welcome.
+
+### Recently shipped (v1.1.0)
+
+- **Infinite agentic writing loop (`workflow-infinite-writing`)** — unbounded chapter-after-chapter novel production with persistent loop state, per-chapter quality gates, drift sentinels, and explicit stop conditions.
+
+### Next directions
+
+- **Loop telemetry & drift dashboard** — deterministic reporting over long autonomous runs: per-chapter word and quality trends, gate pass rates, drift-sentinel history, and unresolved threads at stop time.
+- **Project-calibrated prose baseline** — anti-slop auditing that learns each novel's own statistical fingerprint (rhythm, dialogue ratio, lexical texture) so intentional style is never flattened by generic pattern rules.
+- **Memory query CLI** — a deterministic interface over the 9 JSON indexes for agent loops and author diagnostics: who-knows-what checks, unpaid setups, trace gaps, and timeline feasibility from a single command.
+- **Parallel audit fan-out** — scaling "find inconsistencies in everything I've written" by splitting the manuscript into independently audited chunks, then consolidating findings into one ranked report.
+- **Submission-grade manuscript export** — frontmatter-aware DOCX/EPUB assembly from `manuscript/chapters/` following scene-break, title-page, and chapter-numbering conventions.
+
+### Ongoing refinements
 
 - Close remaining coverage gaps in the 37+ genre matrix with additional subgenre specialists.
 - Grow the `references/` playbook library for the most-used skills.
