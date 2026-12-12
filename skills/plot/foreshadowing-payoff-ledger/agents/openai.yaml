@@ -1,0 +1,4 @@
+interface:
+  display_name: "Foreshadowing & Payoff Ledger"
+  short_description: "Track setups, payoffs, Chekhov's guns, and subtlety balance"
+  default_prompt: "Use $foreshadowing-payoff-ledger to audit or plan setups and payoffs."

@@ -1,0 +1,15 @@
+{
+  "rules": [
+    {
+      "id": "rule-tide-binding",
+      "name": "The Tide-Binding",
+      "domain": "magic",
+      "canon_status": "canon",
+      "file": "world/rules/rule-tide-binding.md",
+      "forbidden_actions": [
+        "open the sea-gate"
+      ]
+    }
+  ],
+  "schema_version": "1.0.0"
+}

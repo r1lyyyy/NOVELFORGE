@@ -1,0 +1,4 @@
+interface:
+  display_name: "World Politics & Economy"
+  short_description: "Model governments, laws, factions, trade, and shadow economies"
+  default_prompt: "Use $world-politics-economy to design governments, institutions, economies, and faction power."

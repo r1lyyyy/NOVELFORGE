@@ -1,0 +1,4 @@
+interface:
+  display_name: "Relationship Evolution"
+  short_description: "Drive earned relationship shifts, estrangement, and repair"
+  default_prompt: "Use $relationship-evolution to plan and track how this relationship changes over time."

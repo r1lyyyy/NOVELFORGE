@@ -1,0 +1,4 @@
+interface:
+  display_name: "Workflow: Complete Novel"
+  short_description: "Audit, revise, and finish the whole novel"
+  default_prompt: "Use $workflow-complete-novel to take my nearly finished novel across the finish line."

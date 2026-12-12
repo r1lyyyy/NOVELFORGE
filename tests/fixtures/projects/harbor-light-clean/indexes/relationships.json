@@ -1,0 +1,16 @@
+{
+  "relationships": [
+    {
+      "id": "rel-elena-tomas",
+      "participants": [
+        "char-elena-maris",
+        "char-tomas-vale"
+      ],
+      "type": "friendship",
+      "current_status": "severed_by_death",
+      "canon_status": "canon",
+      "file": "relationships/rel-elena-tomas.md"
+    }
+  ],
+  "schema_version": "1.0.0"
+}

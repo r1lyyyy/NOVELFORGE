@@ -1,0 +1,21 @@
+{
+  "facts": [
+    {
+      "id": "sec-heirloom",
+      "summary": "The keeper's logbook hides a deed.",
+      "truth_status": "true",
+      "canon_status": "canon",
+      "character_states": {
+        "char-elena-maris": {
+          "state": "knows",
+          "learned_at_order": 5,
+          "learned_source": "witnessed"
+        },
+        "char-tomas-vale": {
+          "state": "unaware"
+        }
+      }
+    }
+  ],
+  "schema_version": "1.0.0"
+}

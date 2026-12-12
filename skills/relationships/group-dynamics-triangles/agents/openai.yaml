@@ -1,0 +1,4 @@
+interface:
+  display_name: "Group Dynamics & Triangles"
+  short_description: "Orchestrate ensembles, triangles, coalitions, and fractures"
+  default_prompt: "Use $group-dynamics-triangles to map ensemble coalitions, triangles, and group tension."

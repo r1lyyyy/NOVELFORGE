@@ -1,0 +1,4 @@
+interface:
+  display_name: "Betrayal & Loyalty"
+  short_description: "Design earned betrayals, double agents, reveals, and fallout"
+  default_prompt: "Use $betrayal-and-loyalty to design a betrayal arc, clues, discovery, and fallout."

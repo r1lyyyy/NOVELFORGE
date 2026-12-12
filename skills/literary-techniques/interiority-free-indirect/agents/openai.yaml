@@ -1,0 +1,4 @@
+interface:
+  display_name: "Interiority & Free Indirect Discourse"
+  short_description: "Render minds: thought, memory, psychic distance"
+  default_prompt: "Use $interiority-free-indirect to deepen this scene's access to the character's mind."

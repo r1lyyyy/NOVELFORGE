@@ -1,0 +1,4 @@
+interface:
+  display_name: "Canon Management"
+  short_description: "Enforce canon hierarchy, decisions, and ambiguity rules"
+  default_prompt: "Use $canon-management to adjudicate canon conflicts, log user decisions, and enforce canon_status boundaries."

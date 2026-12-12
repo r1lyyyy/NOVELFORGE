@@ -1,0 +1,13 @@
+{
+  "plotlines": [
+    {
+      "id": "plot-light-keeper",
+      "title": "The Keeper's Secret",
+      "kind": "main",
+      "status": "resolved",
+      "canon_status": "canon",
+      "file": "plotlines/plot-light-keeper.md"
+    }
+  ],
+  "schema_version": "1.0.0"
+}

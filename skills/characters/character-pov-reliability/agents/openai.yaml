@@ -1,0 +1,4 @@
+interface:
+  display_name: "Character POV & Reliability"
+  short_description: "Set and audit the narration contract"
+  default_prompt: "Use $character-pov-reliability to design or audit this novel's narrator and reliability."

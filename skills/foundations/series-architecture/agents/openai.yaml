@@ -1,0 +1,4 @@
+interface:
+  display_name: "Series Architecture"
+  short_description: "Design multi-book arcs, cast carryover, and series canon"
+  default_prompt: "Use $series-architecture to design the multi-book series structure and canon plan."

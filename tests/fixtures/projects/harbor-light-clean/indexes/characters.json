@@ -1,0 +1,28 @@
+{
+  "characters": [
+    {
+      "id": "char-elena-maris",
+      "name": "Elena Maris",
+      "status": "confirmed_dead",
+      "canon_status": "canon",
+      "file": "characters/deceased/char-elena-maris.md",
+      "birth_year": 1980,
+      "introduction_order": 1,
+      "death_order": 3,
+      "physical_traits": {
+        "eyes": "grey"
+      },
+      "active_injuries": []
+    },
+    {
+      "id": "char-tomas-vale",
+      "name": "Tomas Vale",
+      "status": "active",
+      "canon_status": "canon",
+      "file": "characters/active/char-tomas-vale.md",
+      "introduction_order": 1,
+      "active_injuries": []
+    }
+  ],
+  "schema_version": "1.0.0"
+}

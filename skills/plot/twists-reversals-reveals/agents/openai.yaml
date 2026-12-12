@@ -1,0 +1,4 @@
+interface:
+  display_name: "Twists, Reversals & Reveals"
+  short_description: "Craft earned twists, reversals, reveals, and dramatic irony"
+  default_prompt: "Use $twists-reversals-reveals to design or audit a twist, reversal, or reveal."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Plot Architecture"
+  short_description: "Design plots, subplots, causality, and plotline lifecycles"
+  default_prompt: "Use $plot-architecture to design or audit plotlines and lifecycle dependencies."

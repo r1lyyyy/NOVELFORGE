@@ -1,0 +1,4 @@
+interface:
+  display_name: "Anti-Slop Craft"
+  short_description: "Detect and remove generic AI-flavoured writing"
+  default_prompt: "Use $anti-slop-craft to find and fix what makes this prose feel AI-generated."

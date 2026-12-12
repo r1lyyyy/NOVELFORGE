@@ -1,0 +1,4 @@
+interface:
+  display_name: "Character Physical State"
+  short_description: "Track injuries, healing, possessions, attire, and location"
+  default_prompt: "Use $character-physical-state to track a character's injuries, possessions, and location."

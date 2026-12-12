@@ -1,0 +1,4 @@
+interface:
+  display_name: "Satire & Comedy"
+  short_description: "Comic engines, timing, and upward satire"
+  default_prompt: "Use $genre-satire-comedy to build or audit this comic or satirical novel."

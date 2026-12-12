@@ -1,0 +1,4 @@
+interface:
+  display_name: "Genre Identity & Blending"
+  short_description: "Define primary genre, hybrid contracts, and subversions"
+  default_prompt: "Use $genre-identity-blending to define the novel's genre identity and blending contract."

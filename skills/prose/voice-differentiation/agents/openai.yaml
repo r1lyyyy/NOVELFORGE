@@ -1,0 +1,4 @@
+interface:
+  display_name: "Voice Differentiation"
+  short_description: "Make every narrator and speaker sound distinct"
+  default_prompt: "Use $voice-differentiation to stop characters from all sounding the same."

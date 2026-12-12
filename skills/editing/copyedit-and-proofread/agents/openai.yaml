@@ -1,0 +1,4 @@
+interface:
+  display_name: "Copyedit & Proofread"
+  short_description: "Mechanical correctness and consistency passes"
+  default_prompt: "Use $copyedit-and-proofread for the copyedit and final proofread."

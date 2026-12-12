@@ -1,0 +1,4 @@
+interface:
+  display_name: "Character Arcs & Transformation"
+  short_description: "Design earned character arcs, turning points, and change"
+  default_prompt: "Use $character-arcs-transformation to map or diagnose a character's longitudinal arc."

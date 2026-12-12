@@ -1,0 +1,4 @@
+interface:
+  display_name: "Character Creation"
+  short_description: "Invent distinct characters with canon IDs and profiles"
+  default_prompt: "Use $character-creation to invent a new character and record their profile."

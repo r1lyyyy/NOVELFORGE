@@ -1,0 +1,4 @@
+interface:
+  display_name: "Developmental & Structural Edit"
+  short_description: "Diagnose and fix whole-story architecture"
+  default_prompt: "Use $developmental-structural-edit to diagnose and restructure this manuscript's architecture."

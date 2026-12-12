@@ -1,0 +1,49 @@
+{
+  "events": [
+    {
+      "id": "evt-summoning",
+      "title": "The Summoning",
+      "timeline_order": 5,
+      "canon_status": "canon",
+      "file": "events/evt-summoning.md",
+      "location": "loc-inland",
+      "participants": [
+        "char-tomas-vale"
+      ],
+      "date": "1999-05-03T00:00:00",
+      "causes": [
+        "evt-aftershock"
+      ],
+      "rule_invocations": [
+        {
+          "rule_id": "rule-tide-binding",
+          "action": "open the sea-gate"
+        }
+      ]
+    },
+    {
+      "id": "evt-aftershock",
+      "title": "The Aftershock",
+      "timeline_order": 6,
+      "canon_status": "canon",
+      "file": "events/evt-aftershock.md",
+      "participants": [
+        "char-elena-maris"
+      ],
+      "date": "1999-05-01T00:00:00"
+    },
+    {
+      "id": "evt-rowing",
+      "title": "The Night Rowing",
+      "timeline_order": 3,
+      "canon_status": "canon",
+      "file": "events/evt-rowing.md",
+      "location": "loc-harbor",
+      "participants": [
+        "char-elena-maris"
+      ],
+      "date": "1999-05-02T09:00:00"
+    }
+  ],
+  "schema_version": "1.0.0"
+}

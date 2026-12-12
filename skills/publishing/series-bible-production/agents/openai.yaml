@@ -1,0 +1,4 @@
+interface:
+  display_name: "Series Bible Production"
+  short_description: "Compile a clean, faithful series bible"
+  default_prompt: "Use $series-bible-production to compile this project's series bible."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Irony, Ambiguity & Restraint"
+  short_description: "Engineer irony, funded ambiguity, understatement"
+  default_prompt: "Use $irony-ambiguity-restraint to craft this scene's irony or underplaying."

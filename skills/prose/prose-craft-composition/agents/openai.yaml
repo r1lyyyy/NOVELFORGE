@@ -1,0 +1,4 @@
+interface:
+  display_name: "Prose Craft & Composition"
+  short_description: "Compose publication-grade prose with rhythm and economy"
+  default_prompt: "Use $prose-craft-composition to draft or sharpen manuscript prose with strong syntax, rhythm, and economy."

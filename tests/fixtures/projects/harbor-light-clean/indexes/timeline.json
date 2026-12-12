@@ -1,0 +1,33 @@
+{
+  "chronology_mode": "absolute",
+  "chapters": [
+    {
+      "chapter_id": "ch-01",
+      "sequence_index": 1,
+      "timeline_order": 1,
+      "date": "1999-05-01T08:00:00",
+      "primary_location": "loc-harbor",
+      "present_characters": [
+        "char-elena-maris",
+        "char-tomas-vale"
+      ],
+      "character_ages_stated": {
+        "char-elena-maris": 19
+      },
+      "injuries_ignored_check": {}
+    },
+    {
+      "chapter_id": "ch-02",
+      "sequence_index": 2,
+      "timeline_order": 2,
+      "date": "1999-05-01T18:00:00",
+      "primary_location": "loc-inland",
+      "present_characters": [
+        "char-tomas-vale"
+      ],
+      "elapsed_hours_from_prev": 10,
+      "injuries_ignored_check": {}
+    }
+  ],
+  "schema_version": "1.0.0"
+}

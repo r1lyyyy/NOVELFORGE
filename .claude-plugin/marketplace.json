@@ -1,0 +1,353 @@
+{
+  "name": "novelforge",
+  "owner": {
+    "name": "novelforge"
+  },
+  "metadata": {
+    "description": "Modular novel-writing Agent Skills ecosystem covering concept development, characters, relationships, plotting, structure, worldbuilding, prose, anti-slop, dialogue, research, continuity, editing, genre, publishing, and workflows."
+  },
+  "plugins": [
+    {
+      "name": "novelforge",
+      "source": "./",
+      "description": "Complete NOVELFORGE novel-writing ecosystem: master router plus all 102 specialist skills across 15 categories.",
+      "strict": false,
+      "skills": [
+        "./router",
+        "./skills/foundations/creative-brief-intake",
+        "./skills/foundations/genre-identity-blending",
+        "./skills/foundations/novel-concept-premise",
+        "./skills/foundations/novel-roadmap-scope",
+        "./skills/foundations/series-architecture",
+        "./skills/foundations/theme-and-meaning",
+        "./skills/characters/character-arcs-transformation",
+        "./skills/characters/character-creation",
+        "./skills/characters/character-death-legacy",
+        "./skills/characters/character-disappearance-return",
+        "./skills/characters/character-introduction",
+        "./skills/characters/character-physical-state",
+        "./skills/characters/character-pov-reliability",
+        "./skills/characters/character-psychology",
+        "./skills/characters/character-secrets-knowledge",
+        "./skills/characters/character-voice-mannerisms",
+        "./skills/characters/human-emotional-realism",
+        "./skills/relationships/betrayal-and-loyalty",
+        "./skills/relationships/group-dynamics-triangles",
+        "./skills/relationships/power-imbalance-toxic-dynamics",
+        "./skills/relationships/relationship-architecture",
+        "./skills/relationships/relationship-evolution",
+        "./skills/plot/climaxes-and-resolutions",
+        "./skills/plot/foreshadowing-payoff-ledger",
+        "./skills/plot/multi-strand-plotting",
+        "./skills/plot/mystery-suspense-intrigue",
+        "./skills/plot/narrative-events-consequences",
+        "./skills/plot/plot-architecture",
+        "./skills/plot/scene-intelligence",
+        "./skills/plot/twists-reversals-reveals",
+        "./skills/structure/multi-pov-architecture",
+        "./skills/structure/narrative-frameworks",
+        "./skills/structure/nonlinear-experimental-structure",
+        "./skills/structure/pacing-and-tension",
+        "./skills/structure/reader-experience-diagnostics",
+        "./skills/worldbuilding/fictional-systems-rules",
+        "./skills/worldbuilding/world-consistency-integration",
+        "./skills/worldbuilding/world-geography-places",
+        "./skills/worldbuilding/world-history-lore",
+        "./skills/worldbuilding/world-politics-economy",
+        "./skills/worldbuilding/world-society-culture",
+        "./skills/prose/anti-ai-pattern-revision",
+        "./skills/prose/anti-slop-craft",
+        "./skills/prose/description-atmosphere-tone",
+        "./skills/prose/narrative-voice-style",
+        "./skills/prose/prose-craft-composition",
+        "./skills/prose/voice-differentiation",
+        "./skills/dialogue/dialect-multilingual-speech",
+        "./skills/dialogue/dialogue-subtext-conflict",
+        "./skills/dialogue/group-conversation-staging",
+        "./skills/dialogue/natural-dialogue-craft",
+        "./skills/research/domain-research-protocol",
+        "./skills/research/historical-period-accuracy",
+        "./skills/research/research-to-canon-integration",
+        "./skills/continuity/canon-management",
+        "./skills/continuity/change-impact-analysis",
+        "./skills/continuity/continuity-auditing",
+        "./skills/continuity/knowledge-state-tracking",
+        "./skills/continuity/timeline-chronology",
+        "./skills/literary-techniques/imagery-metaphor-symbolism",
+        "./skills/literary-techniques/interiority-free-indirect",
+        "./skills/literary-techniques/irony-ambiguity-restraint",
+        "./skills/literary-techniques/narrative-framing-intertext",
+        "./skills/editing/copyedit-and-proofread",
+        "./skills/editing/developmental-structural-edit",
+        "./skills/editing/line-and-prose-edit",
+        "./skills/editing/manuscript-audit-diagnostics",
+        "./skills/editing/revision-planning",
+        "./skills/editing/targeted-scene-chapter-revision",
+        "./skills/genre/genre-action-adventure",
+        "./skills/genre/genre-contemporary-domestic",
+        "./skills/genre/genre-crime-noir",
+        "./skills/genre/genre-dystopian-post-apocalyptic",
+        "./skills/genre/genre-espionage",
+        "./skills/genre/genre-experimental",
+        "./skills/genre/genre-fantasy",
+        "./skills/genre/genre-historical-biographical",
+        "./skills/genre/genre-horror-gothic",
+        "./skills/genre/genre-legal-medical-thriller",
+        "./skills/genre/genre-literary-fiction",
+        "./skills/genre/genre-magical-realism",
+        "./skills/genre/genre-mystery-detective",
+        "./skills/genre/genre-political-war",
+        "./skills/genre/genre-psychological-thriller",
+        "./skills/genre/genre-romance",
+        "./skills/genre/genre-satire-comedy",
+        "./skills/genre/genre-science-fiction",
+        "./skills/genre/genre-tragedy",
+        "./skills/genre/genre-western",
+        "./skills/genre/genre-ya-coming-of-age",
+        "./skills/publishing/manuscript-formatting-prep",
+        "./skills/publishing/pitch-synopsis-blurbs",
+        "./skills/publishing/publishing-paths-strategy",
+        "./skills/publishing/query-submission-packages",
+        "./skills/publishing/series-bible-production",
+        "./skills/workflows/workflow-character-lifecycle",
+        "./skills/workflows/workflow-complete-novel",
+        "./skills/workflows/workflow-continue-writing",
+        "./skills/workflows/workflow-import-manuscript",
+        "./skills/workflows/workflow-revise-chapter",
+        "./skills/workflows/workflow-start-novel",
+        "./skills/workflows/workflow-write-chapter"
+      ]
+    },
+    {
+      "name": "router",
+      "source": "./",
+      "description": "NOVELFORGE Master Router: detects project state, operation type, creative mode, and dispatches the minimal set of novel-writing skills.",
+      "strict": false,
+      "skills": [
+        "./router"
+      ]
+    },
+    {
+      "name": "foundations",
+      "source": "./",
+      "description": "NOVELFORGE Foundations: Concept development, brief intake, genre blending, themes, roadmaps, and series planning.",
+      "strict": false,
+      "skills": [
+        "./skills/foundations/creative-brief-intake",
+        "./skills/foundations/genre-identity-blending",
+        "./skills/foundations/novel-concept-premise",
+        "./skills/foundations/novel-roadmap-scope",
+        "./skills/foundations/series-architecture",
+        "./skills/foundations/theme-and-meaning"
+      ]
+    },
+    {
+      "name": "characters",
+      "source": "./",
+      "description": "NOVELFORGE Characters: Creation, psychology, introductions, arcs, voice, secrets, physical state, absence/return, death/legacy, POV reliability, and emotional realism.",
+      "strict": false,
+      "skills": [
+        "./skills/characters/character-arcs-transformation",
+        "./skills/characters/character-creation",
+        "./skills/characters/character-death-legacy",
+        "./skills/characters/character-disappearance-return",
+        "./skills/characters/character-introduction",
+        "./skills/characters/character-physical-state",
+        "./skills/characters/character-pov-reliability",
+        "./skills/characters/character-psychology",
+        "./skills/characters/character-secrets-knowledge",
+        "./skills/characters/character-voice-mannerisms",
+        "./skills/characters/human-emotional-realism"
+      ]
+    },
+    {
+      "name": "relationships",
+      "source": "./",
+      "description": "NOVELFORGE Relationships: Independent relationship records, organic evolution, betrayals, power imbalances, and group/triangle dynamics.",
+      "strict": false,
+      "skills": [
+        "./skills/relationships/betrayal-and-loyalty",
+        "./skills/relationships/group-dynamics-triangles",
+        "./skills/relationships/power-imbalance-toxic-dynamics",
+        "./skills/relationships/relationship-architecture",
+        "./skills/relationships/relationship-evolution"
+      ]
+    },
+    {
+      "name": "plot",
+      "source": "./",
+      "description": "NOVELFORGE Plot & Narrative Events: Plot architecture, multi-strand braiding, mystery/suspense, twists, setups/payoffs, narrative consequences, climaxes/endings, and scene intelligence.",
+      "strict": false,
+      "skills": [
+        "./skills/plot/climaxes-and-resolutions",
+        "./skills/plot/foreshadowing-payoff-ledger",
+        "./skills/plot/multi-strand-plotting",
+        "./skills/plot/mystery-suspense-intrigue",
+        "./skills/plot/narrative-events-consequences",
+        "./skills/plot/plot-architecture",
+        "./skills/plot/scene-intelligence",
+        "./skills/plot/twists-reversals-reveals"
+      ]
+    },
+    {
+      "name": "structure",
+      "source": "./",
+      "description": "NOVELFORGE Structure & Pacing: Optional frameworks, nonlinear/experimental forms, multi-POV design, pacing/tension, and reader experience diagnostics.",
+      "strict": false,
+      "skills": [
+        "./skills/structure/multi-pov-architecture",
+        "./skills/structure/narrative-frameworks",
+        "./skills/structure/nonlinear-experimental-structure",
+        "./skills/structure/pacing-and-tension",
+        "./skills/structure/reader-experience-diagnostics"
+      ]
+    },
+    {
+      "name": "worldbuilding",
+      "source": "./",
+      "description": "NOVELFORGE Worldbuilding: Geography/places, history/lore, society/culture, politics/economy, fictional systems/rules, and world consistency.",
+      "strict": false,
+      "skills": [
+        "./skills/worldbuilding/fictional-systems-rules",
+        "./skills/worldbuilding/world-consistency-integration",
+        "./skills/worldbuilding/world-geography-places",
+        "./skills/worldbuilding/world-history-lore",
+        "./skills/worldbuilding/world-politics-economy",
+        "./skills/worldbuilding/world-society-culture"
+      ]
+    },
+    {
+      "name": "prose",
+      "source": "./",
+      "description": "NOVELFORGE Prose & Anti-Slop: Prose composition, narrative voice, atmosphere/tone, anti-slop craft, anti-AI-pattern revision, and voice differentiation.",
+      "strict": false,
+      "skills": [
+        "./skills/prose/anti-ai-pattern-revision",
+        "./skills/prose/anti-slop-craft",
+        "./skills/prose/description-atmosphere-tone",
+        "./skills/prose/narrative-voice-style",
+        "./skills/prose/prose-craft-composition",
+        "./skills/prose/voice-differentiation"
+      ]
+    },
+    {
+      "name": "dialogue",
+      "source": "./",
+      "description": "NOVELFORGE Dialogue: Natural spoken dialogue, subtext/arguments/confrontations, group staging, and dialect/multilingual speech.",
+      "strict": false,
+      "skills": [
+        "./skills/dialogue/dialect-multilingual-speech",
+        "./skills/dialogue/dialogue-subtext-conflict",
+        "./skills/dialogue/group-conversation-staging",
+        "./skills/dialogue/natural-dialogue-craft"
+      ]
+    },
+    {
+      "name": "research",
+      "source": "./",
+      "description": "NOVELFORGE Research & Accuracy: Source-verified domain research, historical period accuracy, and canon-safe integration.",
+      "strict": false,
+      "skills": [
+        "./skills/research/domain-research-protocol",
+        "./skills/research/historical-period-accuracy",
+        "./skills/research/research-to-canon-integration"
+      ]
+    },
+    {
+      "name": "continuity",
+      "source": "./",
+      "description": "NOVELFORGE Continuity & Canon: Canon hierarchy governance, continuity auditing, character knowledge tracking, timeline chronology, and change-impact analysis.",
+      "strict": false,
+      "skills": [
+        "./skills/continuity/canon-management",
+        "./skills/continuity/change-impact-analysis",
+        "./skills/continuity/continuity-auditing",
+        "./skills/continuity/knowledge-state-tracking",
+        "./skills/continuity/timeline-chronology"
+      ]
+    },
+    {
+      "name": "literary-techniques",
+      "source": "./",
+      "description": "NOVELFORGE Literary Techniques: Imagery/metaphor/symbolism, irony/ambiguity/restraint, interiority/free indirect discourse, and narrative framing/intertext.",
+      "strict": false,
+      "skills": [
+        "./skills/literary-techniques/imagery-metaphor-symbolism",
+        "./skills/literary-techniques/interiority-free-indirect",
+        "./skills/literary-techniques/irony-ambiguity-restraint",
+        "./skills/literary-techniques/narrative-framing-intertext"
+      ]
+    },
+    {
+      "name": "editing",
+      "source": "./",
+      "description": "NOVELFORGE Editing & Revision: Developmental/structural edit, line/prose edit, copyedit/proofread, targeted scene/chapter revision, manuscript audits, and revision planning.",
+      "strict": false,
+      "skills": [
+        "./skills/editing/copyedit-and-proofread",
+        "./skills/editing/developmental-structural-edit",
+        "./skills/editing/line-and-prose-edit",
+        "./skills/editing/manuscript-audit-diagnostics",
+        "./skills/editing/revision-planning",
+        "./skills/editing/targeted-scene-chapter-revision"
+      ]
+    },
+    {
+      "name": "genre",
+      "source": "./",
+      "description": "NOVELFORGE Genre Specialists: Dedicated craft, reader promises, and pitfalls across 37+ genres and subgenres.",
+      "strict": false,
+      "skills": [
+        "./skills/genre/genre-action-adventure",
+        "./skills/genre/genre-contemporary-domestic",
+        "./skills/genre/genre-crime-noir",
+        "./skills/genre/genre-dystopian-post-apocalyptic",
+        "./skills/genre/genre-espionage",
+        "./skills/genre/genre-experimental",
+        "./skills/genre/genre-fantasy",
+        "./skills/genre/genre-historical-biographical",
+        "./skills/genre/genre-horror-gothic",
+        "./skills/genre/genre-legal-medical-thriller",
+        "./skills/genre/genre-literary-fiction",
+        "./skills/genre/genre-magical-realism",
+        "./skills/genre/genre-mystery-detective",
+        "./skills/genre/genre-political-war",
+        "./skills/genre/genre-psychological-thriller",
+        "./skills/genre/genre-romance",
+        "./skills/genre/genre-satire-comedy",
+        "./skills/genre/genre-science-fiction",
+        "./skills/genre/genre-tragedy",
+        "./skills/genre/genre-western",
+        "./skills/genre/genre-ya-coming-of-age"
+      ]
+    },
+    {
+      "name": "publishing",
+      "source": "./",
+      "description": "NOVELFORGE Publishing & Preparation: Manuscript formatting/ebook/print prep, pitch/synopsis/blurbs, query packages, publishing strategy, and series bible production.",
+      "strict": false,
+      "skills": [
+        "./skills/publishing/manuscript-formatting-prep",
+        "./skills/publishing/pitch-synopsis-blurbs",
+        "./skills/publishing/publishing-paths-strategy",
+        "./skills/publishing/query-submission-packages",
+        "./skills/publishing/series-bible-production"
+      ]
+    },
+    {
+      "name": "workflows",
+      "source": "./",
+      "description": "NOVELFORGE End-to-End Workflows: Orchestrated pipelines for starting, continuing, drafting chapters, character lifecycles, revising chapters, importing manuscripts, and completing novels.",
+      "strict": false,
+      "skills": [
+        "./skills/workflows/workflow-character-lifecycle",
+        "./skills/workflows/workflow-complete-novel",
+        "./skills/workflows/workflow-continue-writing",
+        "./skills/workflows/workflow-import-manuscript",
+        "./skills/workflows/workflow-revise-chapter",
+        "./skills/workflows/workflow-start-novel",
+        "./skills/workflows/workflow-write-chapter"
+      ]
+    }
+  ]
+}

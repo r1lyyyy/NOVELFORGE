@@ -1,0 +1,4 @@
+interface:
+  display_name: "Manuscript Audit & Diagnostics"
+  short_description: "Whole-manuscript health report, read-only"
+  default_prompt: "Use $manuscript-audit-diagnostics for a full read-only assessment of my draft."

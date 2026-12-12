@@ -1,0 +1,4 @@
+interface:
+  display_name: "World Geography & Places"
+  short_description: "Design places, climate, transit matrices, and location records"
+  default_prompt: "Use $world-geography-places to design locations, terrain, climate, and travel-time records."

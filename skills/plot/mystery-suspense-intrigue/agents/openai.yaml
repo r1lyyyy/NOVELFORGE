@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mystery, Suspense & Intrigue"
+  short_description: "Engineer fair-play mysteries, suspense engines, and intrigue"
+  default_prompt: "Use $mystery-suspense-intrigue to design clues, red herrings, or suspense."

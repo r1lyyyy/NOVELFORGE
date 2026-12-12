@@ -1,0 +1,4 @@
+interface:
+  display_name: "Western"
+  short_description: "Frontier codes, land, and priced violence"
+  default_prompt: "Use $genre-western to build or audit this western or neo-western."

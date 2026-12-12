@@ -1,0 +1,17 @@
+{
+  "events": [
+    {
+      "id": "evt-storm",
+      "title": "The Storm",
+      "timeline_order": 2,
+      "canon_status": "canon",
+      "file": "events/evt-storm.md",
+      "location": "loc-inland",
+      "participants": [
+        "char-tomas-vale"
+      ],
+      "date": "1999-05-01T18:00:00"
+    }
+  ],
+  "schema_version": "1.0.0"
+}

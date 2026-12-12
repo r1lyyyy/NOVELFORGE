@@ -1,0 +1,4 @@
+interface:
+  display_name: "Knowledge State Tracking"
+  short_description: "Track character knowledge states and prevent omniscience"
+  default_prompt: "Use $knowledge-state-tracking to update indexes/knowledge.json and audit scenes for character omniscience."

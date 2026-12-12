@@ -1,0 +1,4 @@
+interface:
+  display_name: "Magical Realism"
+  short_description: "Matter-of-fact marvels, real-world meaning"
+  default_prompt: "Use $genre-magical-realism to write or audit this magical-realist novel."

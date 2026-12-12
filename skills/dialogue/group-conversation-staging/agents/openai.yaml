@@ -1,0 +1,4 @@
+interface:
+  display_name: "Group Conversation Staging"
+  short_description: "Stage 3+ speaker scenes with clarity"
+  default_prompt: "Use $group-conversation-staging to stage this dinner, council, or ensemble scene."

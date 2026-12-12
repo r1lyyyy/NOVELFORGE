@@ -1,0 +1,4 @@
+interface:
+  display_name: "Historical & Period Accuracy"
+  short_description: "Audit period details, adoption lag, idioms, and anachronisms"
+  default_prompt: "Use $historical-period-accuracy to audit period authenticity and detect anachronisms."

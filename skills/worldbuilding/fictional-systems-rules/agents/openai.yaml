@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fictional Systems & Rules"
+  short_description: "Define magic, tech, species, costs, limits, and rule invariants"
+  default_prompt: "Use $fictional-systems-rules to design magic, tech, or supernatural rules and constraints."

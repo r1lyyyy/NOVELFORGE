@@ -1,0 +1,4 @@
+interface:
+  display_name: "Manuscript Formatting & Prep"
+  short_description: "Clean submission and export formatting"
+  default_prompt: "Use $manuscript-formatting-prep to format this manuscript for submission."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fantasy"
+  short_description: "Secondary worlds, magic costs, myth-scale stakes"
+  default_prompt: "Use $genre-fantasy to build or audit this fantasy novel."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Description, Atmosphere & Tone"
+  short_description: "Craft concrete description, mood, tone, and transitions"
+  default_prompt: "Use $description-atmosphere-tone to sharpen sensory description, atmosphere, tone, or scene transitions."

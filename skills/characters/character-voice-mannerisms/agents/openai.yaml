@@ -1,0 +1,4 @@
+interface:
+  display_name: "Character Voice & Mannerisms"
+  short_description: "Build unique character speech, cadence, and mannerisms"
+  default_prompt: "Use $character-voice-mannerisms to define a character's voice and behavioral fingerprint."

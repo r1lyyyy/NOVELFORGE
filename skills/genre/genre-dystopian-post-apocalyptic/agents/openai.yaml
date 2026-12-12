@@ -1,0 +1,4 @@
+interface:
+  display_name: "Dystopian & Post-Apocalyptic"
+  short_description: "Oppressive orders, collapse, and survival costs"
+  default_prompt: "Use $genre-dystopian-post-apocalyptic to build or audit this dystopian or apocalypse novel."

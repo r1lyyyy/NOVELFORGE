@@ -1,0 +1,4 @@
+interface:
+  display_name: "Science Fiction"
+  short_description: "Speculative premises and consequence discipline"
+  default_prompt: "Use $genre-science-fiction to build or audit this SF novel's premise and consequences."

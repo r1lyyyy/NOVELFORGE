@@ -1,0 +1,4 @@
+interface:
+  display_name: "Narrative Events & Consequences"
+  short_description: "Record canon events and model calibrated real-world fallout"
+  default_prompt: "Use $narrative-events-consequences to log an event and model its fallout."

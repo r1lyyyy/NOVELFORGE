@@ -1,0 +1,4 @@
+interface:
+  display_name: "Change Impact Analysis"
+  short_description: "Trace canon dependency ripples before making story edits"
+  default_prompt: "Use $change-impact-analysis to trace the Canon Dependency Graph and draft a revisions/chg-NNN.md memo."

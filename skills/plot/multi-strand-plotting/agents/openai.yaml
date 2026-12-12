@@ -1,0 +1,4 @@
+interface:
+  display_name: "Multi-Strand Plotting"
+  short_description: "Braid parallel storylines, handoffs, and convergence timing"
+  default_prompt: "Use $multi-strand-plotting to weave and balance interconnected storylines."

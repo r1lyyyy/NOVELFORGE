@@ -1,0 +1,4 @@
+interface:
+  display_name: "Continuity Auditing"
+  short_description: "Audit manuscripts for character, world, and plot conflicts"
+  default_prompt: "Use $continuity-auditing to audit this chapter or novel for continuity contradictions and index drift."

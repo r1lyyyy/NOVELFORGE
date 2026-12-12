@@ -1,0 +1,4 @@
+interface:
+  display_name: "Workflow: Import Manuscript"
+  short_description: "Ingest an existing draft into project memory"
+  default_prompt: "Use $workflow-import-manuscript to bring my existing manuscript into NOVELFORGE."

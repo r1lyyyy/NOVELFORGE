@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mystery & Detective Fiction"
+  short_description: "Design fair-play mysteries, sleuth craft, and detective arcs"
+  default_prompt: "Use $genre-mystery-detective to align sleuth method, fair-play clueing, and detective conventions."

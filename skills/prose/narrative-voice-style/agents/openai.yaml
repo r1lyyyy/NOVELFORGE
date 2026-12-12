@@ -1,0 +1,4 @@
+interface:
+  display_name: "Narrative Voice & Style"
+  short_description: "Define and sustain authorial voice, distance, and style"
+  default_prompt: "Use $narrative-voice-style to define, audit, or preserve this novel's voice and STYLE-GUIDE.md."

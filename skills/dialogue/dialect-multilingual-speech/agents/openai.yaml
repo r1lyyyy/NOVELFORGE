@@ -1,0 +1,4 @@
+interface:
+  display_name: "Dialect & Multilingual Speech"
+  short_description: "Render dialect, idiom, and code-switching authentically"
+  default_prompt: "Use $dialect-multilingual-speech to render or repair this character's speech variety."

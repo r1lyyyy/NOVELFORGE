@@ -1,0 +1,4 @@
+interface:
+  display_name: "Human Emotional Realism"
+  short_description: "Render emotion as behaviour, not labels"
+  default_prompt: "Use $human-emotional-realism to make this scene's emotions psychologically true."

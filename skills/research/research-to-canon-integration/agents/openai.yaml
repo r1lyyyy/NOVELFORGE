@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research-to-Canon Integration"
+  short_description: "Weave research into scenes while protecting fictional canon"
+  default_prompt: "Use $research-to-canon-integration to weave research into scenes and resolve canon tensions."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Character Psychology"
+  short_description: "Design inner conflict, motives, flaws, and antagonists"
+  default_prompt: "Use $character-psychology to deepen a character's motivation, flaws, and worldview."

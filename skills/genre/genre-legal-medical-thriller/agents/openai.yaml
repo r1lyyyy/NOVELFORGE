@@ -1,0 +1,4 @@
+interface:
+  display_name: "Legal & Medical Thriller"
+  short_description: "Courtroom and clinical procedure as suspense"
+  default_prompt: "Use $genre-legal-medical-thriller to build this courtroom or medical thriller."

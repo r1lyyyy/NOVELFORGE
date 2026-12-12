@@ -1,0 +1,4 @@
+interface:
+  display_name: "Historical & Biographical Fiction"
+  short_description: "Documented pasts, provenance discipline"
+  default_prompt: "Use $genre-historical-biographical to build or audit this historical novel."

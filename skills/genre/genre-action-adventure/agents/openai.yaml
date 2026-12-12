@@ -1,0 +1,4 @@
+interface:
+  display_name: "Action & Adventure"
+  short_description: "Set-pieces, logistics, and momentum"
+  default_prompt: "Use $genre-action-adventure to choreograph this adventure's set-pieces."

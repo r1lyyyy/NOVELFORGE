@@ -1,0 +1,4 @@
+interface:
+  display_name: "Workflow: Continue Writing"
+  short_description: "Resume seamlessly from project memory"
+  default_prompt: "Use $workflow-continue-writing to pick up my novel exactly where we left off."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Espionage"
+  short_description: "Tradecraft, moles, and the price of lies"
+  default_prompt: "Use $genre-espionage to plot or audit this spy novel."

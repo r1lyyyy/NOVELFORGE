@@ -1,0 +1,4 @@
+interface:
+  display_name: "Romance"
+  short_description: "Love-story architecture and ending contracts"
+  default_prompt: "Use $genre-romance to build or audit this romance's arcs and beats."

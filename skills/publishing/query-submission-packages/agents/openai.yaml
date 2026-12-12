@@ -1,0 +1,4 @@
+interface:
+  display_name: "Query & Submission Packages"
+  short_description: "Query letters built to target guidelines"
+  default_prompt: "Use $query-submission-packages to write my query letter and submission package."

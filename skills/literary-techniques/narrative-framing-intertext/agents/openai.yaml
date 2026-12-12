@@ -1,0 +1,4 @@
+interface:
+  display_name: "Narrative Framing & Intertext"
+  short_description: "Frames, documents, nested tales, provenance"
+  default_prompt: "Use $narrative-framing-intertext to build this novel's documentary or framed devices."

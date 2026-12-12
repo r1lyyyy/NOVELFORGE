@@ -1,0 +1,4 @@
+interface:
+  display_name: "Multi-POV Architecture"
+  short_description: "Design rotating-POV and ensemble narration"
+  default_prompt: "Use $multi-pov-architecture to plan or audit this novel's POV rotation."

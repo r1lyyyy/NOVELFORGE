@@ -1,0 +1,4 @@
+interface:
+  display_name: "NOVELFORGE Master Router"
+  short_description: "Dispatch novel-writing requests to the right specialist skills"
+  default_prompt: "Use $router to select and coordinate NOVELFORGE skills for this novel task."

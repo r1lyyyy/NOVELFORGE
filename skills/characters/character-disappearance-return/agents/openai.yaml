@@ -1,0 +1,4 @@
+interface:
+  display_name: "Character Disappearance & Return"
+  short_description: "Manage absences, disappearances, captures, and returns"
+  default_prompt: "Use $character-disappearance-return to manage a character's long absence or return."

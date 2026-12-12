@@ -1,0 +1,4 @@
+interface:
+  display_name: "Political & War Fiction"
+  short_description: "Statecraft, campaigns, and power's price"
+  default_prompt: "Use $genre-political-war to plot or audit this political or war novel."

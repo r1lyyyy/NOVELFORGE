@@ -1,0 +1,4 @@
+interface:
+  display_name: "Tragedy"
+  short_description: "Earned ruin, recognition, and catharsis"
+  default_prompt: "Use $genre-tragedy to build or audit this tragic arc."

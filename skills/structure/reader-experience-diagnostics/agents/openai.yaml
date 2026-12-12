@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reader Experience Diagnostics"
+  short_description: "Audit curiosity, clarity, and emotional landing"
+  default_prompt: "Use $reader-experience-diagnostics to audit how this manuscript lands on a reader."

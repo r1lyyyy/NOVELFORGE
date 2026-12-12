@@ -1,0 +1,4 @@
+interface:
+  display_name: "Climaxes & Resolutions"
+  short_description: "Design earned climaxes, denouements, and resonant endings"
+  default_prompt: "Use $climaxes-and-resolutions to design or audit the climax and ending."

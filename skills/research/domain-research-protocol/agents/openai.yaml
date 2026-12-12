@@ -1,0 +1,4 @@
+interface:
+  display_name: "Domain Research Protocol"
+  short_description: "Conduct source-verified research with 5-tier epistemic dossiers"
+  default_prompt: "Use $domain-research-protocol to research real-world domains and build a verified dossier."

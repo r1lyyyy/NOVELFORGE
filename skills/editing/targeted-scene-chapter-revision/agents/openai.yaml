@@ -1,0 +1,4 @@
+interface:
+  display_name: "Targeted Scene & Chapter Revision"
+  short_description: "Surgical single-scene edits, neighbours intact"
+  default_prompt: "Use $targeted-scene-chapter-revision to revise this one scene without collateral damage."

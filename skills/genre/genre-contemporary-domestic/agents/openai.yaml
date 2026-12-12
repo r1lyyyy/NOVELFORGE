@@ -1,0 +1,4 @@
+interface:
+  display_name: "Contemporary & Domestic Fiction"
+  short_description: "Shape contemporary family, marriage, and everyday social drama"
+  default_prompt: "Use $genre-contemporary-domestic to develop domestic dynamics, social pressure, and subtle turning points."

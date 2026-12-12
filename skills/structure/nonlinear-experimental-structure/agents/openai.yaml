@@ -1,0 +1,4 @@
+interface:
+  display_name: "Nonlinear & Experimental Structure"
+  short_description: "Design out-of-order, frame, and experimental forms"
+  default_prompt: "Use $nonlinear-experimental-structure to design or audit this nonlinear narrative."

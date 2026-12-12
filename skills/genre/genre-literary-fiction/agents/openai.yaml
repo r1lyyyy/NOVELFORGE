@@ -1,0 +1,4 @@
+interface:
+  display_name: "Literary Fiction"
+  short_description: "Craft literary fiction with interiority, precision, and depth"
+  default_prompt: "Use $genre-literary-fiction to shape literary fiction interiority, subtle arcs, and prose resonance."

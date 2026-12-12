@@ -1,0 +1,4 @@
+interface:
+  display_name: "Character Introduction"
+  short_description: "Stage memorable character entrances and lifecycle updates"
+  default_prompt: "Use $character-introduction to plan or execute a character's first entrance."

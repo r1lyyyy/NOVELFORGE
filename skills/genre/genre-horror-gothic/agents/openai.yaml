@@ -1,0 +1,4 @@
+interface:
+  display_name: "Horror & Gothic"
+  short_description: "Dread engineering and the uncanny"
+  default_prompt: "Use $genre-horror-gothic to build or audit this horror novel's dread architecture."

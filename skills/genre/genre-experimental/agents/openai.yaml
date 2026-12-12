@@ -1,0 +1,4 @@
+interface:
+  display_name: "Experimental Fiction"
+  short_description: "Constraint, concept, and form as meaning"
+  default_prompt: "Use $genre-experimental to design or audit this experimental novel."

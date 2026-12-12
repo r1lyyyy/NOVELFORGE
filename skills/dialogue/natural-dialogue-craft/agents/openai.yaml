@@ -1,0 +1,4 @@
+interface:
+  display_name: "Natural Dialogue Craft"
+  short_description: "Make dialogue sound like real spoken speech"
+  default_prompt: "Use $natural-dialogue-craft to make this conversation sound like people actually talking."

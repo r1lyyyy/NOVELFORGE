@@ -1,0 +1,4 @@
+interface:
+  display_name: "Novel Concept & Premise"
+  short_description: "Develop and stress-test novel concepts and story premises"
+  default_prompt: "Use $novel-concept-premise to develop and test a novel premise from an idea."

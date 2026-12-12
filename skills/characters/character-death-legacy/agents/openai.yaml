@@ -1,0 +1,4 @@
+interface:
+  display_name: "Character Death & Legacy"
+  short_description: "Manage earned character deaths, fallout, and legacy"
+  default_prompt: "Use $character-death-legacy to design, evaluate, or record a character death."

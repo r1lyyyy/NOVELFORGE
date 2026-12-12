@@ -1,0 +1,235 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "NOVELFORGE Project Indexes Schema",
+  "version": "1.0.0",
+  "enums": {
+    "character_status": [
+      "planned",
+      "unintroduced",
+      "introduced",
+      "active",
+      "missing",
+      "absent",
+      "captured",
+      "injured",
+      "presumed_dead",
+      "confirmed_dead",
+      "resurrected",
+      "retired",
+      "departed",
+      "unknown"
+    ],
+    "plotline_status": [
+      "proposed",
+      "planned",
+      "introduced",
+      "active",
+      "developing",
+      "intersecting",
+      "complicated",
+      "suspended",
+      "dormant",
+      "resolved",
+      "abandoned",
+      "reopened"
+    ],
+    "canon_status": [
+      "canon",
+      "tentative_canon",
+      "proposed",
+      "retconned",
+      "superseded",
+      "unknown",
+      "deliberately_ambiguous"
+    ],
+    "knowledge_epistemic_state": [
+      "knows",
+      "suspects",
+      "mistaken",
+      "unaware",
+      "concealing"
+    ],
+    "setup_status": [
+      "planted",
+      "reinforced",
+      "paid_off",
+      "subverted",
+      "abandoned"
+    ],
+    "research_confidence": [
+      "verified_fact",
+      "strongly_supported",
+      "reasonable_inference",
+      "uncertain",
+      "fictional_invention"
+    ],
+    "creative_mode": [
+      "collaborative",
+      "autonomous",
+      "director",
+      "editor",
+      "researcher",
+      "continuity_supervisor",
+      "ghostwriter"
+    ]
+  },
+  "files": {
+    "characters.json": {
+      "required_root_keys": ["schema_version", "characters"],
+      "item_required": ["id", "name", "status", "canon_status", "file"],
+      "item_optional": [
+        "aliases",
+        "birth_year",
+        "age_at_story_start",
+        "physical_traits",
+        "active_injuries",
+        "possessions",
+        "first_mention_chapter",
+        "introduction_chapter",
+        "introduction_order",
+        "last_appearance_chapter",
+        "death_chapter",
+        "death_order",
+        "death_type",
+        "resurrection_chapter",
+        "resurrection_order",
+        "current_location",
+        "voice_signature",
+        "plotlines",
+        "notes"
+      ]
+    },
+    "relationships.json": {
+      "required_root_keys": ["schema_version", "relationships"],
+      "item_required": ["id", "participants", "type", "current_status", "canon_status", "file"],
+      "item_optional": [
+        "historical_statuses",
+        "emotional_state",
+        "trust",
+        "affection",
+        "resentment",
+        "dependence",
+        "conflict",
+        "power_balance",
+        "shared_history",
+        "secrets_between",
+        "turning_points",
+        "last_updated_chapter"
+      ]
+    },
+    "plotlines.json": {
+      "required_root_keys": ["schema_version", "plotlines"],
+      "item_required": ["id", "title", "kind", "status", "canon_status", "file"],
+      "item_optional": [
+        "introduced_chapter",
+        "last_touched_chapter",
+        "resolved_chapter",
+        "characters",
+        "depends_on_plotlines",
+        "depends_on_events",
+        "events",
+        "dormant_threshold_chapters",
+        "summary"
+      ]
+    },
+    "events.json": {
+      "required_root_keys": ["schema_version", "events"],
+      "item_required": ["id", "title", "timeline_order", "canon_status", "file"],
+      "item_optional": [
+        "chapter",
+        "scene",
+        "date",
+        "relative_time",
+        "location",
+        "participants",
+        "causes",
+        "immediate_effects",
+        "delayed_effects",
+        "information_revealed",
+        "information_concealed",
+        "related_plotlines",
+        "related_relationships",
+        "is_flashback",
+        "is_flashforward",
+        "injuries_inflicted",
+        "injuries_healed",
+        "character_status_changes",
+        "trait_observations",
+        "rule_invocations",
+        "importance"
+      ]
+    },
+    "locations.json": {
+      "required_root_keys": ["schema_version", "locations"],
+      "item_required": ["id", "name", "type", "canon_status", "file"],
+      "item_optional": [
+        "former_names",
+        "parent_location",
+        "region",
+        "climate",
+        "status",
+        "travel_times_hours",
+        "notes"
+      ]
+    },
+    "timeline.json": {
+      "required_root_keys": ["schema_version", "chronology_mode", "chapters"],
+      "item_required": ["chapter_id", "sequence_index", "timeline_order"],
+      "item_optional": [
+        "title",
+        "file",
+        "date",
+        "relative_time",
+        "elapsed_hours_from_prev",
+        "pov_character",
+        "primary_location",
+        "is_flashback",
+        "is_flashforward",
+        "present_characters",
+        "referenced_secrets_used",
+        "character_ages_stated",
+        "character_traits_stated",
+        "injuries_ignored_check",
+        "world_rules_used",
+        "canon_status"
+      ]
+    },
+    "knowledge.json": {
+      "required_root_keys": ["schema_version", "facts"],
+      "item_required": ["id", "summary", "truth_status", "canon_status", "character_states"],
+      "item_optional": [
+        "reader_knows_at_order",
+        "evidence_present",
+        "evidence_concealed",
+        "related_plotlines"
+      ]
+    },
+    "setups.json": {
+      "required_root_keys": ["schema_version", "setups"],
+      "item_required": ["id", "description", "status", "canon_status"],
+      "item_optional": [
+        "planted_chapter",
+        "planted_order",
+        "intended_payoff",
+        "payoff_chapter",
+        "payoff_order",
+        "reader_awareness",
+        "character_awareness",
+        "subtlety_note",
+        "related_plotlines"
+      ]
+    },
+    "world-rules.json": {
+      "required_root_keys": ["schema_version", "rules"],
+      "item_required": ["id", "name", "domain", "canon_status", "file"],
+      "item_optional": [
+        "capabilities",
+        "limitations",
+        "costs",
+        "forbidden_actions",
+        "exceptions",
+        "established_in_chapter"
+      ]
+    }
+  }
+}

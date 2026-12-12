@@ -1,0 +1,4 @@
+interface:
+  display_name: "Theme & Meaning"
+  short_description: "Build thematic questions, counter-arguments, and motifs"
+  default_prompt: "Use $theme-and-meaning to develop the novel's thematic tensions and arguments."

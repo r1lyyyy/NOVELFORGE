@@ -1,0 +1,4 @@
+interface:
+  display_name: "Workflow: Start Novel"
+  short_description: "Launch a novel from any spark to scaffolded project"
+  default_prompt: "Use $workflow-start-novel to turn this story idea into an initialized NOVELFORGE novel project."

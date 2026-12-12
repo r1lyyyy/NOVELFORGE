@@ -1,0 +1,4 @@
+interface:
+  display_name: "Scene Intelligence"
+  short_description: "Design and diagnose scenes, micro-tension, and quiet beats"
+  default_prompt: "Use $scene-intelligence to design or diagnose a scene's structure and shift."

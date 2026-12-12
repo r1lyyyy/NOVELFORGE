@@ -1,0 +1,4 @@
+interface:
+  display_name: "Creative Brief Intake"
+  short_description: "Parse creative briefs, canon vs assumptions, and work modes"
+  default_prompt: "Use $creative-brief-intake to parse my notes, canon, and creative authority mode."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Power Imbalance & Toxic Dynamics"
+  short_description: "Craft realistic coercive, manipulative, and toxic dynamics"
+  default_prompt: "Use $power-imbalance-toxic-dynamics to build or audit an asymmetric toxic relationship."

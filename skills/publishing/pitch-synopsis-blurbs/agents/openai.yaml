@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pitch, Synopsis & Blurbs"
+  short_description: "Loglines, synopses, and back-cover hooks"
+  default_prompt: "Use $pitch-synopsis-blurbs to write this novel's synopsis or blurb."

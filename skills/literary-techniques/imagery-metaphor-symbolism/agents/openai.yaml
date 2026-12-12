@@ -1,0 +1,4 @@
+interface:
+  display_name: "Imagery, Metaphor & Symbolism"
+  short_description: "Craft earned images, motifs, and organic symbols"
+  default_prompt: "Use $imagery-metaphor-symbolism to build or repair this novel's figurative layer."

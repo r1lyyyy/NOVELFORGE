@@ -1,0 +1,4 @@
+interface:
+  display_name: "Line & Prose Edit"
+  short_description: "Sentence-level polish preserving author voice"
+  default_prompt: "Use $line-and-prose-edit to tighten and sharpen this chapter's prose."

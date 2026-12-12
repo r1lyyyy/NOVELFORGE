@@ -1,0 +1,4 @@
+interface:
+  display_name: "Revision Planning"
+  short_description: "Sequence messy notes into safe revision passes"
+  default_prompt: "Use $revision-planning to turn these notes into an ordered revision plan."

@@ -1,0 +1,23 @@
+{
+  "setups": [
+    {
+      "id": "setup-lighthouse-key",
+      "description": "The lighthouse key passed at the dock",
+      "status": "planted",
+      "canon_status": "canon",
+      "planted_chapter": "ch-01",
+      "planted_order": 1,
+      "required_by_order": 3
+    },
+    {
+      "id": "setup-logbook",
+      "description": "The logbook's hidden deed",
+      "status": "paid_off",
+      "canon_status": "canon",
+      "planted_chapter": "ch-01",
+      "planted_order": 1,
+      "payoff_order": 2
+    }
+  ],
+  "schema_version": "1.0.0"
+}

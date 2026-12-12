@@ -1,0 +1,4 @@
+interface:
+  display_name: "Narrative Frameworks"
+  short_description: "Apply optional story frameworks as diagnostic lenses"
+  default_prompt: "Use $narrative-frameworks to plan or diagnose this novel's structure."

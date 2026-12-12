@@ -1,0 +1,77 @@
+{
+  "chronology_mode": "absolute",
+  "chapters": [
+    {
+      "chapter_id": "ch-01",
+      "sequence_index": 1,
+      "timeline_order": 1,
+      "date": "1999-05-01T08:00:00",
+      "primary_location": "loc-harbor",
+      "present_characters": [
+        "char-elena-maris",
+        "char-tomas-vale"
+      ],
+      "character_ages_stated": {
+        "char-elena-maris": 19
+      },
+      "injuries_ignored_check": {}
+    },
+    {
+      "chapter_id": "ch-02",
+      "sequence_index": 2,
+      "timeline_order": 2,
+      "date": "1999-05-01T12:00:00",
+      "primary_location": "loc-inland",
+      "present_characters": [
+        "char-elena-maris",
+        "char-tomas-vale",
+        "char-ghost-plan"
+      ],
+      "elapsed_hours_from_prev": 4,
+      "character_ages_stated": {
+        "char-elena-maris": 30
+      },
+      "injuries_ignored_check": {}
+    },
+    {
+      "chapter_id": "ch-03",
+      "sequence_index": 3,
+      "timeline_order": 3,
+      "date": "1999-05-02T09:00:00",
+      "primary_location": "loc-inland",
+      "present_characters": [
+        "char-elena-maris"
+      ],
+      "character_traits_stated": {
+        "char-elena-maris": {
+          "eyes": "green"
+        }
+      },
+      "injuries_ignored_check": {
+        "char-elena-maris": []
+      },
+      "referenced_secrets_used": [
+        {
+          "character_id": "char-elena-maris",
+          "fact_id": "sec-heirloom"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-04",
+      "sequence_index": 4,
+      "timeline_order": 4,
+      "date": "1999-05-02T15:00:00",
+      "primary_location": "loc-inland",
+      "present_characters": [
+        "char-elena-maris"
+      ],
+      "injuries_ignored_check": {
+        "char-elena-maris": [
+          "broken-wrist"
+        ]
+      }
+    }
+  ],
+  "schema_version": "1.0.0"
+}

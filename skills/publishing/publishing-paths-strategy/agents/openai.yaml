@@ -1,0 +1,4 @@
+interface:
+  display_name: "Publishing Paths & Strategy"
+  short_description: "Trad, indie, and hybrid strategy, research-first"
+  default_prompt: "Use $publishing-paths-strategy to plan this book's route to readers."

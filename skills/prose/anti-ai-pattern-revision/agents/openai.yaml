@@ -1,0 +1,4 @@
+interface:
+  display_name: "Anti-AI Pattern Revision"
+  short_description: "Rebuild uniform syntax and formulaic architecture"
+  default_prompt: "Use $anti-ai-pattern-revision to de-uniformise this chapter's prose architecture."

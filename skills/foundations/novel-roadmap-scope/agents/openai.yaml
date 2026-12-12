@@ -1,0 +1,4 @@
+interface:
+  display_name: "Novel Roadmap & Scope"
+  short_description: "Scope novel length, planning mode, and adaptive milestones"
+  default_prompt: "Use $novel-roadmap-scope to scope the novel's length, planning style, and roadmap."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pacing & Tension"
+  short_description: "Fix momentum, tension curves, and chapter rhythm"
+  default_prompt: "Use $pacing-and-tension to diagnose why this draft drags or rushes."

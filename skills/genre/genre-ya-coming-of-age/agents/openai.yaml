@@ -1,0 +1,4 @@
+interface:
+  display_name: "Young Adult & Coming-of-Age"
+  short_description: "Threshold stories with honest adolescent voice"
+  default_prompt: "Use $genre-ya-coming-of-age to build or audit this coming-of-age novel."

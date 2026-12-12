@@ -1,0 +1,4 @@
+interface:
+  display_name: "Character Secrets & Knowledge"
+  short_description: "Design character secrets, concealed pasts, and reveals"
+  default_prompt: "Use $character-secrets-knowledge to design a character's secrets and reveal cascade."

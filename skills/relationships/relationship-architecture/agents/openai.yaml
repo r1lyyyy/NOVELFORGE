@@ -1,0 +1,4 @@
+interface:
+  display_name: "Relationship Architecture"
+  short_description: "Design and track independent multi-axis relationship records"
+  default_prompt: "Use $relationship-architecture to create and record an independent character relationship."

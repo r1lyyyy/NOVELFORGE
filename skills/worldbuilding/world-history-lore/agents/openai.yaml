@@ -1,0 +1,4 @@
+interface:
+  display_name: "World History & Lore"
+  short_description: "Build layered history, collective memory, and live lore"
+  default_prompt: "Use $world-history-lore to build historical timelines, myths, and live legacy pressures."

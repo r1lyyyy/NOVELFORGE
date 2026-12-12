@@ -1,0 +1,4 @@
+interface:
+  display_name: "Psychological Thriller"
+  short_description: "Paranoia, gaslighting, and minds under siege"
+  default_prompt: "Use $genre-psychological-thriller to plot or audit this psychological suspense novel."

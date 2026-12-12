@@ -1,0 +1,4 @@
+interface:
+  display_name: "Workflow: Revise Chapter"
+  short_description: "Surgically revise a chapter with neighbor and canon checks"
+  default_prompt: "Use $workflow-revise-chapter to archive, surgically revise, verify, and log changes to this chapter."

@@ -1,0 +1,25 @@
+{
+  "locations": [
+    {
+      "id": "loc-harbor",
+      "name": "Harbor Row",
+      "type": "district",
+      "canon_status": "canon",
+      "file": "world/geography/loc-harbor.md",
+      "travel_times_hours": {
+        "loc-inland": 10
+      }
+    },
+    {
+      "id": "loc-inland",
+      "name": "Inland Chapel",
+      "type": "building",
+      "canon_status": "canon",
+      "file": "world/geography/loc-inland.md",
+      "travel_times_hours": {
+        "loc-harbor": 10
+      }
+    }
+  ],
+  "schema_version": "1.0.0"
+}

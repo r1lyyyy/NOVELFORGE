@@ -1,0 +1,4 @@
+interface:
+  display_name: "Workflow: Character Lifecycle"
+  short_description: "Orchestrate character entrances, absences, returns, and deaths"
+  default_prompt: "Use $workflow-character-lifecycle to plan, draft, and sync a major character introduction, absence, return, or death."

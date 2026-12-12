@@ -1,0 +1,4 @@
+interface:
+  display_name: "World Society & Culture"
+  short_description: "Design cultures, customs, belief systems, and daily life"
+  default_prompt: "Use $world-society-culture to develop customs, social classes, beliefs, and everyday culture."

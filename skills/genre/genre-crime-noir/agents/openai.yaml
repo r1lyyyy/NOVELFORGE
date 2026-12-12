@@ -1,0 +1,4 @@
+interface:
+  display_name: "Crime Fiction & Noir"
+  short_description: "Build crime, heist, and noir stories with moral compromise"
+  default_prompt: "Use $genre-crime-noir to calibrate criminal logistics, moral complicity, and noir atmosphere."

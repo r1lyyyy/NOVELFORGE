@@ -1,0 +1,4 @@
+interface:
+  display_name: "Workflow: Write Chapter"
+  short_description: "Draft, audit, and sync a complete novel chapter end to end"
+  default_prompt: "Use $workflow-write-chapter to draft the next chapter with selective context, anti-slop check, continuity audit, and memory sync."

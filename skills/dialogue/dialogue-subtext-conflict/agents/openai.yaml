@@ -1,0 +1,4 @@
+interface:
+  display_name: "Dialogue Subtext & Conflict"
+  short_description: "Design the real transaction under conversations"
+  default_prompt: "Use $dialogue-subtext-conflict to build this argument, negotiation, or loaded exchange."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "World Consistency & Integration"
+  short_description: "Weave worldbuilding into prose and check cross-domain ripples"
+  default_prompt: "Use $world-consistency-integration to weave world details organically and check world canon."

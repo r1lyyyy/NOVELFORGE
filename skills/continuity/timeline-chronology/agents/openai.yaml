@@ -1,0 +1,4 @@
+interface:
+  display_name: "Timeline & Chronology"
+  short_description: "Manage dates, relative time, ages, travel, and flashbacks"
+  default_prompt: "Use $timeline-chronology to organize chapters, verify ages and travel times, and run timeline checks."
