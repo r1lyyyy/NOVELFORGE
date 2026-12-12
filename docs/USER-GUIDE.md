@@ -112,9 +112,23 @@ python3 scripts/reference-check.py ./my-novel
 
 # Anti-slop & AI-pattern surface diagnostic on manuscript prose
 python3 scripts/prose-audit.py ./my-novel/manuscript/chapters
+
+# Ask project memory questions directly (who knows what, unpaid setups, last seen)
+python3 scripts/query-memory.py ./my-novel who-knows "the logbook deed"
+python3 scripts/query-memory.py ./my-novel unresolved-setups
+
+# Learn your novel's own prose fingerprint, then detect drift in new chapters
+python3 scripts/prose-baseline.py ./my-novel learn
+python3 scripts/prose-baseline.py ./my-novel check
+
+# Report on an infinite writing loop's health (lost chapters, length inflation, slop regression)
+python3 scripts/loop-report.py ./my-novel
+
+# Export the assembled manuscript to EPUB or DOCX
+python3 scripts/export-manuscript.py ./my-novel --format epub --output novel.epub
 ```
 
-Append `--json` for machine-readable output or `--strict` to fail on warnings as well as errors.
+Append `--json` for machine-readable output or `--strict` to fail on warnings as well as errors. For a full-manuscript sweep at scale (20+ chapters), ask the agent for a parallel fan-out audit — it audits the chapters in chunks and consolidates one ranked report.
 
 ## Troubleshooting
 

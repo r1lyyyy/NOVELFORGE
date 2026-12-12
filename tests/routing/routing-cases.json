@@ -4,140 +4,262 @@
     "kind": "core-prompt",
     "prompt": "Help me write a psychological thriller.",
     "expected_operation": "creation",
-    "expected_any": ["genre-psychological-thriller", "novel-concept-premise", "workflow-start-novel"],
-    "expected_all": ["genre-psychological-thriller"],
-    "forbidden": ["character-death-legacy", "copyedit-and-proofread"]
+    "expected_any": [
+      "genre-psychological-thriller",
+      "novel-concept-premise",
+      "workflow-start-novel"
+    ],
+    "expected_all": [
+      "genre-psychological-thriller"
+    ],
+    "forbidden": [
+      "character-death-legacy",
+      "copyedit-and-proofread"
+    ]
   },
   {
     "id": "prompt.02.char-intro-antagonist",
     "kind": "core-prompt",
     "prompt": "Introduce a new character who eventually becomes the antagonist.",
     "expected_operation": "introduction",
-    "expected_all": ["character-introduction", "character-creation"],
-    "expected_any": ["character-arcs-transformation", "character-psychology"],
-    "forbidden": ["character-death-legacy"]
+    "expected_all": [
+      "character-introduction",
+      "character-creation"
+    ],
+    "expected_any": [
+      "character-arcs-transformation",
+      "character-psychology"
+    ],
+    "forbidden": [
+      "character-death-legacy"
+    ]
   },
   {
     "id": "prompt.03.kill-brother-devastating",
     "kind": "core-prompt",
     "prompt": "Kill off the protagonist's brother, but make it emotionally devastating.",
     "expected_operation": "removal",
-    "expected_all": ["character-death-legacy"],
-    "expected_any": ["human-emotional-realism", "relationship-evolution", "narrative-events-consequences"],
-    "forbidden": ["character-disappearance-return"]
+    "expected_all": [
+      "character-death-legacy"
+    ],
+    "expected_any": [
+      "human-emotional-realism",
+      "relationship-evolution",
+      "narrative-events-consequences"
+    ],
+    "forbidden": [
+      "character-disappearance-return"
+    ]
   },
   {
     "id": "prompt.04.disappear-100-pages",
     "kind": "core-prompt",
     "prompt": "I want this character to disappear for 100 pages and return unexpectedly.",
     "expected_operation": "removal",
-    "expected_all": ["character-disappearance-return"],
-    "expected_any": ["timeline-chronology", "foreshadowing-payoff-ledger"],
-    "forbidden": ["character-death-legacy"]
+    "expected_all": [
+      "character-disappearance-return"
+    ],
+    "expected_any": [
+      "timeline-chronology",
+      "foreshadowing-payoff-ledger"
+    ],
+    "forbidden": [
+      "character-death-legacy"
+    ]
   },
   {
     "id": "prompt.05.relationship-deteriorate",
     "kind": "core-prompt",
     "prompt": "Make the relationship between these two characters deteriorate gradually.",
-    "expected_any": ["relationship-evolution"],
-    "expected_all": ["relationship-evolution"],
-    "forbidden": ["character-death-legacy", "manuscript-formatting-prep"]
+    "expected_any": [
+      "relationship-evolution"
+    ],
+    "expected_all": [
+      "relationship-evolution"
+    ],
+    "forbidden": [
+      "character-death-legacy",
+      "manuscript-formatting-prep"
+    ]
   },
   {
     "id": "prompt.06.less-ai-generated",
     "kind": "core-prompt",
     "prompt": "Rewrite this chapter so it feels less AI-generated.",
     "expected_operation": "modification",
-    "expected_all": ["anti-slop-craft"],
-    "expected_any": ["anti-ai-pattern-revision", "line-and-prose-edit"],
-    "forbidden": ["world-geography-places"]
+    "expected_all": [
+      "anti-slop-craft"
+    ],
+    "expected_any": [
+      "anti-ai-pattern-revision",
+      "line-and-prose-edit"
+    ],
+    "forbidden": [
+      "world-geography-places"
+    ]
   },
   {
     "id": "prompt.07.research-1990s-chicago-police",
     "kind": "core-prompt",
     "prompt": "Research how police investigations actually work in 1990s Chicago.",
-    "expected_all": ["domain-research-protocol"],
-    "expected_any": ["historical-period-accuracy", "research-to-canon-integration"],
-    "forbidden": ["genre-fantasy"]
+    "expected_all": [
+      "domain-research-protocol"
+    ],
+    "expected_any": [
+      "historical-period-accuracy",
+      "research-to-canon-integration"
+    ],
+    "forbidden": [
+      "genre-fantasy"
+    ]
   },
   {
     "id": "prompt.08.real-people-arguing",
     "kind": "core-prompt",
     "prompt": "Make the dialogue sound like two real people arguing.",
     "expected_operation": "modification",
-    "expected_all": ["dialogue-subtext-conflict"],
-    "expected_any": ["natural-dialogue-craft", "voice-differentiation"],
-    "forbidden": ["world-history-lore"]
+    "expected_all": [
+      "dialogue-subtext-conflict"
+    ],
+    "expected_any": [
+      "natural-dialogue-craft",
+      "voice-differentiation"
+    ],
+    "forbidden": [
+      "world-history-lore"
+    ]
   },
   {
     "id": "prompt.09.fictional-city-worldbuilding",
     "kind": "core-prompt",
     "prompt": "Create a fictional city with a convincing history, economy, culture and geography.",
     "expected_operation": "creation",
-    "expected_all": ["world-geography-places"],
-    "expected_any": ["world-history-lore", "world-politics-economy", "world-society-culture"],
-    "forbidden": ["query-submission-packages"]
+    "expected_all": [
+      "world-geography-places"
+    ],
+    "expected_any": [
+      "world-history-lore",
+      "world-politics-economy",
+      "world-society-culture"
+    ],
+    "forbidden": [
+      "query-submission-packages"
+    ]
   },
   {
     "id": "prompt.10.three-interconnected-storylines",
     "kind": "core-prompt",
     "prompt": "I want three interconnected storylines that eventually collide.",
-    "expected_all": ["multi-strand-plotting"],
-    "expected_any": ["plot-architecture", "multi-pov-architecture"],
-    "forbidden": ["copyedit-and-proofread"]
+    "expected_all": [
+      "multi-strand-plotting"
+    ],
+    "expected_any": [
+      "plot-architecture",
+      "multi-pov-architecture"
+    ],
+    "forbidden": [
+      "copyedit-and-proofread"
+    ]
   },
   {
     "id": "prompt.11.find-inconsistencies",
     "kind": "core-prompt",
     "prompt": "Find inconsistencies in everything I've written so far.",
     "expected_operation": "audit",
-    "expected_all": ["continuity-auditing"],
-    "expected_any": ["timeline-chronology", "knowledge-state-tracking", "manuscript-audit-diagnostics"],
-    "forbidden": ["genre-romance"]
+    "expected_all": [
+      "continuity-auditing"
+    ],
+    "expected_any": [
+      "timeline-chronology",
+      "knowledge-state-tracking",
+      "manuscript-audit-diagnostics"
+    ],
+    "forbidden": [
+      "genre-romance"
+    ]
   },
   {
     "id": "prompt.12.sympathetic-antagonist",
     "kind": "core-prompt",
     "prompt": "Make the antagonist sympathetic without excusing their actions.",
-    "expected_all": ["character-psychology"],
-    "expected_any": ["human-emotional-realism", "character-arcs-transformation"],
-    "forbidden": ["manuscript-formatting-prep"]
+    "expected_all": [
+      "character-psychology"
+    ],
+    "expected_any": [
+      "human-emotional-realism",
+      "character-arcs-transformation"
+    ],
+    "forbidden": [
+      "manuscript-formatting-prep"
+    ]
   },
   {
     "id": "prompt.13.continue-writing",
     "kind": "core-prompt",
     "prompt": "Continue writing from where we left off.",
     "expected_operation": "execution",
-    "expected_all": ["workflow-continue-writing"],
-    "expected_any": ["workflow-write-chapter", "prose-craft-composition"],
-    "forbidden": ["query-submission-packages"]
+    "expected_all": [
+      "workflow-continue-writing"
+    ],
+    "expected_any": [
+      "workflow-write-chapter",
+      "prose-craft-composition"
+    ],
+    "forbidden": [
+      "query-submission-packages"
+    ]
   },
   {
     "id": "prompt.14.restructure-third-act",
     "kind": "core-prompt",
     "prompt": "Completely restructure the third act.",
     "expected_operation": "modification",
-    "expected_all": ["developmental-structural-edit"],
-    "expected_any": ["pacing-and-tension", "climaxes-and-resolutions", "change-impact-analysis"],
-    "forbidden": ["dialect-multilingual-speech"]
+    "expected_all": [
+      "developmental-structural-edit"
+    ],
+    "expected_any": [
+      "pacing-and-tension",
+      "climaxes-and-resolutions",
+      "change-impact-analysis"
+    ],
+    "forbidden": [
+      "dialect-multilingual-speech"
+    ]
   },
   {
     "id": "prompt.15.ambiguous-satisfying-ending",
     "kind": "core-prompt",
     "prompt": "Make the ending ambiguous but satisfying.",
     "expected_operation": "resolution",
-    "expected_all": ["climaxes-and-resolutions"],
-    "expected_any": ["irony-ambiguity-restraint", "reader-experience-diagnostics"],
-    "forbidden": ["character-creation"]
+    "expected_all": [
+      "climaxes-and-resolutions"
+    ],
+    "expected_any": [
+      "irony-ambiguity-restraint",
+      "reader-experience-diagnostics"
+    ],
+    "forbidden": [
+      "character-creation"
+    ]
   },
   {
     "id": "combo.01.ch4-friend-betrayal-death",
     "kind": "multi-skill",
     "prompt": "Introduce a new character in chapter four who becomes the protagonist's closest friend, secretly betrays them near the end, and eventually dies protecting them.",
     "expected_operation": "introduction",
-    "expected_all": ["character-introduction", "betrayal-and-loyalty", "character-death-legacy"],
-    "expected_any": ["character-creation", "foreshadowing-payoff-ledger", "character-secrets-knowledge"],
-    "forbidden": ["manuscript-formatting-prep"],
+    "expected_all": [
+      "character-introduction",
+      "betrayal-and-loyalty",
+      "character-death-legacy"
+    ],
+    "expected_any": [
+      "character-creation",
+      "foreshadowing-payoff-ledger",
+      "character-secrets-knowledge"
+    ],
+    "forbidden": [
+      "manuscript-formatting-prep"
+    ],
     "top_k": 12
   },
   {
@@ -145,129 +267,278 @@
     "kind": "retcon",
     "prompt": "Retcon our established canon: actually make Elena and Marcus half-siblings and trace every chapter and timeline detail this breaks.",
     "expected_operation": "retcon",
-    "expected_all": ["canon-management", "change-impact-analysis"],
-    "expected_any": ["continuity-auditing", "timeline-chronology"],
-    "forbidden": ["pitch-synopsis-blurbs"]
+    "expected_all": [
+      "canon-management",
+      "change-impact-analysis"
+    ],
+    "expected_any": [
+      "continuity-auditing",
+      "timeline-chronology"
+    ],
+    "forbidden": [
+      "pitch-synopsis-blurbs"
+    ]
   },
   {
     "id": "combo.03.nonlinear-epistolary-mystery",
     "kind": "nonlinear",
     "prompt": "Design a nonlinear fragmented mystery told through police transcripts, letters, and unreliable diaries.",
-    "expected_any": ["nonlinear-experimental-structure", "narrative-framing-intertext", "genre-mystery-detective"],
-    "expected_all": ["nonlinear-experimental-structure"],
-    "forbidden": ["narrative-frameworks"]
+    "expected_any": [
+      "nonlinear-experimental-structure",
+      "narrative-framing-intertext",
+      "genre-mystery-detective"
+    ],
+    "expected_all": [
+      "nonlinear-experimental-structure"
+    ],
+    "forbidden": [
+      "narrative-frameworks"
+    ]
   },
   {
     "id": "combo.04.who-knows-murder-secret",
     "kind": "continuity",
     "prompt": "Audit who knows that Victor forged the autopsy report and check whether Clara acts on that secret too early.",
     "expected_operation": "audit",
-    "expected_all": ["knowledge-state-tracking"],
-    "expected_any": ["character-secrets-knowledge", "continuity-auditing"],
-    "forbidden": ["genre-western"]
+    "expected_all": [
+      "knowledge-state-tracking"
+    ],
+    "expected_any": [
+      "character-secrets-knowledge",
+      "continuity-auditing"
+    ],
+    "forbidden": [
+      "genre-western"
+    ]
   },
   {
     "id": "combo.05.import-existing-draft",
     "kind": "workflow",
     "prompt": "Import my existing 22-chapter draft into NOVELFORGE memory files without altering my prose.",
-    "expected_all": ["workflow-import-manuscript"],
-    "expected_any": ["continuity-auditing", "manuscript-audit-diagnostics"],
-    "forbidden": ["prose-craft-composition"]
+    "expected_all": [
+      "workflow-import-manuscript"
+    ],
+    "expected_any": [
+      "continuity-auditing",
+      "manuscript-audit-diagnostics"
+    ],
+    "forbidden": [
+      "prose-craft-composition"
+    ]
   },
   {
     "id": "combo.06.brainstorm-only-dark-spark",
     "kind": "analysis",
-    "prompt": "Let's brainstorm ideas for a dark novel about a missing person — don't write any chapters yet.",
+    "prompt": "Let's brainstorm ideas for a dark novel about a missing person \u2014 don't write any chapters yet.",
     "expected_operation": "analysis",
-    "expected_any": ["novel-concept-premise", "creative-brief-intake", "genre-crime-noir"],
-    "forbidden": ["copyedit-and-proofread", "manuscript-formatting-prep"]
+    "expected_any": [
+      "novel-concept-premise",
+      "creative-brief-intake",
+      "genre-crime-noir"
+    ],
+    "forbidden": [
+      "copyedit-and-proofread",
+      "manuscript-formatting-prep"
+    ]
   },
   {
     "id": "combo.07.magic-system-rules",
     "kind": "worldbuilding",
     "prompt": "Design a hard magic system with clear costs, limitations, and political consequences for a dark fantasy trilogy.",
-    "expected_all": ["fictional-systems-rules"],
-    "expected_any": ["genre-fantasy", "world-politics-economy", "series-architecture"],
-    "forbidden": ["genre-contemporary-domestic"]
+    "expected_all": [
+      "fictional-systems-rules"
+    ],
+    "expected_any": [
+      "genre-fantasy",
+      "world-politics-economy",
+      "series-architecture"
+    ],
+    "forbidden": [
+      "genre-contemporary-domestic"
+    ]
   },
   {
     "id": "combo.08.voice-all-sound-same",
     "kind": "prose",
     "prompt": "Every character in my dialogue sounds like the exact same articulate narrator. Help me differentiate their voices and verbal habits.",
-    "expected_all": ["voice-differentiation"],
-    "expected_any": ["character-voice-mannerisms", "natural-dialogue-craft"],
-    "forbidden": ["world-geography-places"]
+    "expected_all": [
+      "voice-differentiation"
+    ],
+    "expected_any": [
+      "character-voice-mannerisms",
+      "natural-dialogue-craft"
+    ],
+    "forbidden": [
+      "world-geography-places"
+    ]
   },
   {
     "id": "combo.09.dinner-scene-six-speakers",
     "kind": "dialogue",
     "prompt": "Stage a tense family dinner conversation with six people interrupting each other and shifting alliances.",
-    "expected_all": ["group-conversation-staging"],
-    "expected_any": ["group-dynamics-triangles", "dialogue-subtext-conflict"],
-    "forbidden": ["world-politics-economy"]
+    "expected_all": [
+      "group-conversation-staging"
+    ],
+    "expected_any": [
+      "group-dynamics-triangles",
+      "dialogue-subtext-conflict"
+    ],
+    "forbidden": [
+      "world-politics-economy"
+    ]
   },
   {
     "id": "combo.10.query-and-blurb",
     "kind": "publishing",
     "prompt": "Write a literary agent query letter, a one-page synopsis, and a back-cover blurb for my finished novel.",
-    "expected_all": ["query-submission-packages", "pitch-synopsis-blurbs"],
-    "expected_any": ["publishing-paths-strategy"],
-    "forbidden": ["character-introduction"]
+    "expected_all": [
+      "query-submission-packages",
+      "pitch-synopsis-blurbs"
+    ],
+    "expected_any": [
+      "publishing-paths-strategy"
+    ],
+    "forbidden": [
+      "character-introduction"
+    ]
   },
   {
     "id": "combo.11.toxic-manipulative-mentor",
     "kind": "relationships",
     "prompt": "Portray a manipulative, codependent mentor relationship with subtle power imbalances and coercion.",
-    "expected_all": ["power-imbalance-toxic-dynamics"],
-    "expected_any": ["relationship-architecture", "character-psychology"],
-    "forbidden": ["genre-satire-comedy"]
+    "expected_all": [
+      "power-imbalance-toxic-dynamics"
+    ],
+    "expected_any": [
+      "relationship-architecture",
+      "character-psychology"
+    ],
+    "forbidden": [
+      "genre-satire-comedy"
+    ]
   },
   {
     "id": "combo.12.chekhov-gun-audit",
     "kind": "plot",
     "prompt": "Track all my foreshadowing setups, planted clues, and Chekhov's guns so nothing goes unpaid by the finale.",
-    "expected_all": ["foreshadowing-payoff-ledger"],
-    "expected_any": ["mystery-suspense-intrigue", "climaxes-and-resolutions"],
-    "forbidden": ["dialect-multilingual-speech"]
+    "expected_all": [
+      "foreshadowing-payoff-ledger"
+    ],
+    "expected_any": [
+      "mystery-suspense-intrigue",
+      "climaxes-and-resolutions"
+    ],
+    "forbidden": [
+      "dialect-multilingual-speech"
+    ]
   },
   {
     "id": "combo.13.historical-biographical-anachronisms",
     "kind": "research",
     "prompt": "Check my 1880s London biographical historical novel for period anachronisms in medicine and everyday material culture.",
-    "expected_all": ["historical-period-accuracy"],
-    "expected_any": ["genre-historical-biographical", "domain-research-protocol"],
-    "forbidden": ["genre-science-fiction"]
+    "expected_all": [
+      "historical-period-accuracy"
+    ],
+    "expected_any": [
+      "genre-historical-biographical",
+      "domain-research-protocol"
+    ],
+    "forbidden": [
+      "genre-science-fiction"
+    ]
   },
   {
     "id": "combo.14.gothic-horror-dread",
     "kind": "genre",
     "prompt": "Build uncanny gothic horror dread inside a decaying cliffside manor without over-explaining the monster.",
-    "expected_all": ["genre-horror-gothic"],
-    "expected_any": ["description-atmosphere-tone", "irony-ambiguity-restraint"],
-    "forbidden": ["genre-romance"]
+    "expected_all": [
+      "genre-horror-gothic"
+    ],
+    "expected_any": [
+      "description-atmosphere-tone",
+      "irony-ambiguity-restraint"
+    ],
+    "forbidden": [
+      "genre-romance"
+    ]
   },
   {
     "id": "combo.15.prose-uniform-syntax-triads",
     "kind": "anti-slop",
     "prompt": "My draft is full of repetitive three-part lists, 'it wasn't X, it was Y' sentences, and tidy paragraph wrap-ups. Audit and deeply revise the patterns.",
-    "expected_all": ["anti-ai-pattern-revision"],
-    "expected_any": ["anti-slop-craft", "line-and-prose-edit"],
-    "forbidden": ["series-architecture"]
+    "expected_all": [
+      "anti-ai-pattern-revision"
+    ],
+    "expected_any": [
+      "anti-slop-craft",
+      "line-and-prose-edit"
+    ],
+    "forbidden": [
+      "series-architecture"
+    ]
   },
   {
     "id": "combo.16.infinite-writing-loop",
     "kind": "workflow",
     "prompt": "Keep writing until the novel is finished, chapter after chapter, without stopping for my input.",
-    "expected_all": ["workflow-infinite-writing"],
-    "expected_any": ["workflow-write-chapter", "anti-slop-craft", "continuity-auditing"],
-    "forbidden": ["workflow-revise-chapter", "novel-concept-premise"]
+    "expected_all": [
+      "workflow-infinite-writing"
+    ],
+    "expected_any": [
+      "workflow-write-chapter",
+      "anti-slop-craft",
+      "continuity-auditing"
+    ],
+    "forbidden": [
+      "workflow-revise-chapter",
+      "novel-concept-premise"
+    ]
   },
   {
     "id": "combo.17.autonomous-rest-of-book",
     "kind": "workflow",
     "prompt": "Write the rest of the book in one autonomous run and take the manuscript to 80,000 words.",
-    "expected_all": ["workflow-infinite-writing"],
-    "expected_any": ["workflow-write-chapter", "anti-slop-craft", "continuity-auditing"],
-    "forbidden": ["workflow-import-manuscript"]
+    "expected_all": [
+      "workflow-infinite-writing"
+    ],
+    "expected_any": [
+      "workflow-write-chapter",
+      "anti-slop-craft",
+      "continuity-auditing"
+    ],
+    "forbidden": [
+      "workflow-import-manuscript"
+    ]
+  },
+  {
+    "id": "combo.18.fanout-whole-manuscript-audit",
+    "kind": "workflow",
+    "prompt": "Audit the whole 40-chapter manuscript chapter by chapter in parallel chunks and consolidate the findings into one report.",
+    "expected_all": [
+      "workflow-fanout-audit"
+    ],
+    "expected_any": [
+      "continuity-auditing",
+      "timeline-chronology",
+      "knowledge-state-tracking"
+    ],
+    "forbidden": [
+      "workflow-import-manuscript"
+    ]
+  },
+  {
+    "id": "combo.19.fanout-after-long-loop",
+    "kind": "workflow",
+    "prompt": "After my long writing loop, sweep every chapter of the novel for continuity drift.",
+    "expected_all": [
+      "workflow-fanout-audit"
+    ],
+    "expected_any": [
+      "continuity-auditing",
+      "workflow-infinite-writing"
+    ],
+    "forbidden": [
+      "workflow-revise-chapter"
+    ]
   }
 ]

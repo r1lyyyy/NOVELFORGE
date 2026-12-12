@@ -75,6 +75,7 @@ The central dispatcher for the NOVELFORGE novel-writing ecosystem. It reads natu
 | "Make the dialogue sound like two real people arguing" | `dialogue-subtext-conflict`, `natural-dialogue-craft` | `voice-differentiation`, `human-emotional-realism` |
 | "Research police investigations in 1990s Chicago" | `domain-research-protocol`, `historical-period-accuracy` | `research-to-canon-integration` |
 | "Find inconsistencies in everything I've written so far" | `continuity-auditing`, `timeline-chronology`, `knowledge-state-tracking` | `workflow-import-manuscript` (if unindexed), `foreshadowing-payoff-ledger` |
+| "Audit the whole manuscript / audit 40 chapters at scale" | `workflow-fanout-audit`, `continuity-auditing` | `timeline-chronology`, `knowledge-state-tracking`, `anti-slop-craft` |
 | "Change [established canon fact]" (retcon) | `canon-management`, `change-impact-analysis` | `targeted-scene-chapter-revision`, `continuity-auditing` |
 | "Prepare query letter / blurb / manuscript formatting" | `query-submission-packages` / `pitch-synopsis-blurbs` / `manuscript-formatting-prep` | `publishing-paths-strategy` |
 
@@ -103,6 +104,6 @@ The router identifies an `introduction` + longitudinal arc planning task across 
 ## Resources
 
 - Read `references/routing-rules.md` for full operation-type decision trees, mode detection, project-state detection, and ambiguity escalation rules.
-- Read `references/skill-catalog.md` for the complete trigger-phrase lookup table across all 103 specialist skills and 15 categories.
+- Read `references/skill-catalog.md` for the complete trigger-phrase lookup table across all 104 specialist skills and 15 categories.
 - Read `references/workflow-composition.md` for multi-skill sequencing patterns, staged context loading, and dynamic pivot rules.
 - Read `references/conflict-resolution.md` when two skills claim overlapping responsibility or when user instructions, canon, research, and genre conventions collide.

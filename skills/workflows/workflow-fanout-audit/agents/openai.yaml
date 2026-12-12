@@ -1,0 +1,4 @@
+interface:
+  display_name: "Workflow: Fan-Out Audit"
+  short_description: "Parallel whole-manuscript audit in chunks"
+  default_prompt: "Use $workflow-fanout-audit to audit every chapter in parallel chunks, merge and dedupe findings, and run the whole-manuscript layer into one ranked report."

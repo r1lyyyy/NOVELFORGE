@@ -2,6 +2,23 @@
 
 All notable changes to NOVELFORGE are documented in this file.
 
+## [1.2.0] - 2026-12-12
+
+### Added
+
+- **Loop telemetry & drift dashboard (`scripts/loop-report.py`):** consolidates an infinite writing run into one health report — chapters completed vs on disk (lost-chapter detection), per-chapter word counts and the length-inflation trend, prose-audit surface metrics per chapter, and drift findings (slop regression, antithesis drift, cadence flattening). Pairs with `workflow-infinite-writing`'s `outlines/write-loop.json`.
+- **Project-calibrated prose baseline (`scripts/prose-baseline.py`):** `learn` computes a novel's own statistical fingerprint (sentence-length mean/CV, dialogue share, lexical richness, adverb density, punctuation habits, openers) into `continuity/prose-baseline.json`; `check` flags deviation from *that author's* signal, so intentional style is never flattened by generic pattern rules.
+- **Memory query CLI (`scripts/query-memory.py`):** 13 deterministic subcommands over the 9 JSON indexes — `who-knows`, `unresolved-setups`, `open-plotlines`, `events`, `character`, `where-is`, `who-was-with`, `last-seen`, `timeline`, `relationships`, `rules`, `locations`, `search` — answering common questions without loading whole project directories into context.
+- **Parallel audit fan-out (`skills/workflows/workflow-fanout-audit/`):** full-manuscript verification at scale — chunked read-only parallel audit waves (continuity, knowledge, timeline, prose batteries per span), a mandatory whole-manuscript merge layer (timeline ordering, setups ledger, plotline dormancy, loop drift), dedupe by entity-pair, and one ranked report in `continuity/`.
+- **Submission-grade manuscript export (`scripts/export-manuscript.py`):** frontmatter-aware EPUB 3 and WordprocessingML DOCX assembly from `manuscript/chapters/` (sequence-index ordering, scene-break preservation, title page from PROJECT.md).
+- **Routing support for scaled auditing:** router fast-dispatch entry ("audit the whole manuscript / audit 40 chapters at scale") plus trigger phrases; two new routing cases (`combo.18`, `combo.19`).
+- **Test suites:** 37 new deterministic script tests under `tests/scripts/` (`query-memory`, `prose-baseline`, `export-manuscript`, `loop-report`).
+- **Documentation:** README novel-side tooling block, user-guide audit section expansion, worked example #17 (parallel audit), roadmap restructured to mark the five directions shipped; `workflow-infinite-writing` now references `loop-report.py` in verification.
+
+### Changed
+
+- Specialist skill count is now **104 + router = 105** (new `workflow-fanout-audit`); counts updated across README badge/intro/tables, `skills/README.md`, category READMEs, `docs/ARCHITECTURE.md`, `docs/COMPATIBILITY.md`, `docs/INSTALLATION.md`.
+
 ## [1.1.0] - 2026-12-12
 
 ### Added

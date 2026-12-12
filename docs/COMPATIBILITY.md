@@ -20,7 +20,7 @@ NOVELFORGE targets the smallest portable subset of the [Agent Skills open specif
 
 ## Managing skill listing budgets
 
-Installing all 104 skills (router + 103 specialists) may exceed compact preloaded listing budgets in some hosts (for example, 1% of context window in Claude Code or 2% in Codex). Two clean mitigations:
+Installing all 105 skills (router + 104 specialists) may exceed compact preloaded listing budgets in some hosts (for example, 1% of context window in Claude Code or 2% in Codex). Two clean mitigations:
 
 1. **Install modularly:** Install `router` + core categories (`foundations`, `characters`, `relationships`, `plot`, `prose`, `dialogue`, `continuity`, `editing`, `workflows`) + only the 1–3 `genre/*` skills relevant to your active novel.
 2. **Raise host listing budget** where supported (e.g., `skillListingBudgetFraction` in Claude Code or `skills.max_context_tokens` in Codex).

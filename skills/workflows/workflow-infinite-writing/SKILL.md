@@ -85,6 +85,11 @@ Owns unbounded, self-sustaining novel production. Where `$workflow-write-chapter
   python3 scripts/timeline-check.py <project-dir>
   python3 scripts/validate-project.py <project-dir> --strict
   ```
+- **Automated (run-level telemetry, once the loop ends or at any checkpoint):**
+  ```bash
+  python3 scripts/loop-report.py <project-dir>
+  ```
+  Surfaces lost chapters, length inflation, slop regression, and cadence flattening across the whole run — the drift sentinels of Steps 4–5, in one screen.
 - **Manual fallback checklist:**
   - `outlines/write-loop.json` exists, is current, and matches `PROJECT.md`'s `current_chapter`.
   - Every completed chapter passed all four gates — or the loop is halted with a written diagnosis.

@@ -8,12 +8,12 @@
 
 [![CI](https://github.com/r1lyyyy/NOVELFORGE/actions/workflows/ci.yml/badge.svg)](https://github.com/r1lyyyy/NOVELFORGE/actions/workflows/ci.yml)
 [![Python](https://img.shields.io/badge/python-3.10%2B-3776AB?logo=python&logoColor=white)](#technology-stack)
-[![Skills](https://img.shields.io/badge/skills-104%20%28103%20%2B%20router%29-161F3E)](#skill-ecosystem-103-specialist-skills--master-router)
+[![Skills](https://img.shields.io/badge/skills-105%20%28104%20%2B%20router%29-161F3E)](#skill-ecosystem-104-specialist-skills--master-router)
 [![Standard](https://img.shields.io/badge/standard-Agent%20Skills-F7C860)](https://agentskills.io)
 [![Release](https://img.shields.io/github/v/release/r1lyyyy/NOVELFORGE?color=D99A2B)](https://github.com/r1lyyyy/NOVELFORGE/releases)
 [![License](https://img.shields.io/badge/license-MIT-D99A2B)](LICENSE)
 
-NOVELFORGE equips any compatible AI agent with **103 specialist skills** and a **Master Router** (104 skills total) across 15 literary, structural, worldbuilding, research, continuity, anti-slop, editing, genre, publishing, and workflow disciplines — backed by a persistent file-based novel memory system and deterministic Python continuity auditors.
+NOVELFORGE equips any compatible AI agent with **104 specialist skills** and a **Master Router** (105 skills total) across 15 literary, structural, worldbuilding, research, continuity, anti-slop, editing, genre, publishing, and workflow disciplines — backed by a persistent file-based novel memory system and deterministic Python continuity auditors.
 
 > **Fundamental principle:** Your creative intent is the source of truth. NOVELFORGE supplies the expertise, persistent memory, continuity auditing, research discipline, and literary execution — without ever forcing your novel into a generic three-act formula, hero's journey, conventional character arc, or AI-polished voice.
 
@@ -102,7 +102,7 @@ See [`docs/EXAMPLES.md`](docs/EXAMPLES.md) for how the router composes skills an
                                 v
 +-------------------------------------------------------------------+
 | 2. Specialist Skill Ecosystem (skills/<category>/<skill-name>/)   |
-|    103 independently loadable skills across 15 categories         |
+|    104 independently loadable skills across 15 categories         |
 +-------------------------------------------------------------------+
                                 |
                                 v
@@ -126,7 +126,7 @@ See [`docs/EXAMPLES.md`](docs/EXAMPLES.md) for how the router composes skills an
 
 The router classifies each request along four orthogonal signals — **project state** (greenfield / existing project / import candidate), **operation type** (creation, introduction, development, modification, removal, resolution, retcon, analysis, execution, audit), **creative authority mode** (7 combinable modes from *collaborative* to *ghostwriter*), and **domain & genre** — then loads only the minimal set of skill bodies. Full details: [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md).
 
-## Skill ecosystem (103 specialist skills + Master Router)
+## Skill ecosystem (104 specialist skills + Master Router)
 
 | Category | Count | Highlights |
 |----------|------:|------------|
@@ -145,7 +145,7 @@ The router classifies each request along four orthogonal signals — **project s
 | [`skills/editing/`](skills/editing/README.md) | 6 | Developmental/structural edit, line/prose edit, copyedit/proofread, surgical chapter revision, manuscript audit, revision planning |
 | [`skills/genre/`](skills/genre/README.md) | 21 | Dedicated craft across 37+ genres: literary, contemporary/domestic, crime/noir, mystery/detective, psychological/legal/medical thrillers, espionage, horror/gothic, sci-fi/cyberpunk, dystopian/post-apocalyptic, fantasy/epic/dark, magical realism, historical/biographical, romance/romantic suspense, political/war, action/adventure, YA/coming-of-age, satire/comedy, tragedy, western, experimental |
 | [`skills/publishing/`](skills/publishing/README.md) | 5 | Manuscript/ebook/print formatting, titles/loglines/synopses/blurbs, query packages, publishing paths strategy, series bible production |
-| [`skills/workflows/`](skills/workflows/README.md) | 8 | Start novel, write chapter, character lifecycle, revise chapter, import existing manuscript, complete novel, continue writing, **infinite agentic writing loop** |
+| [`skills/workflows/`](skills/workflows/README.md) | 9 | Start novel, write chapter, character lifecycle, revise chapter, import existing manuscript, complete novel, continue writing, **infinite agentic writing loop**, **parallel fan-out audit** |
 
 Browse every skill description in [`docs/SKILL-CATALOG.md`](docs/SKILL-CATALOG.md).
 
@@ -190,7 +190,7 @@ The JSON indexes make continuity machine-checkable; the Markdown records keep ev
 All validation scripts and tests use Python 3.10+ standard library only — no installs required:
 
 ```bash
-# Validate all 104 SKILL.md files, frontmatter, links, OpenAI metadata, router, and plugin bundles
+# Validate all 105 SKILL.md files, frontmatter, links, OpenAI metadata, router, and plugin bundles
 python3 scripts/validate-skills.py --strict
 
 # Check Markdown links and entity cross-references
@@ -206,6 +206,24 @@ python3 scripts/run-routing-tests.py
 python3 -m unittest discover -s tests -v
 ```
 
+Novel-side tooling (run against your own project directory) now covers the full loop lifecycle:
+
+```bash
+# Ask project memory questions directly (no whole-directory context load)
+python3 scripts/query-memory.py ./my-novel who-knows "the logbook deed"
+python3 scripts/query-memory.py ./my-novel unresolved-setups
+
+# Learn your novel's own prose fingerprint, then check new chapters against it
+python3 scripts/prose-baseline.py ./my-novel learn
+python3 scripts/prose-baseline.py ./my-novel check
+
+# Report on an infinite writing loop's health and drift
+python3 scripts/loop-report.py ./my-novel
+
+# Export the assembled manuscript to EPUB or DOCX
+python3 scripts/export-manuscript.py ./my-novel --format epub --output novel.epub
+```
+
 ## Project structure
 
 ```text
@@ -214,7 +232,7 @@ NOVELFORGE/
 │   ├── SKILL.md
 │   ├── agents/openai.yaml
 │   └── references/             # routing rules, catalog, workflow composition, conflicts
-├── skills/                     # 103 specialist skills in 15 categories
+├── skills/                     # 104 specialist skills in 15 categories
 │   └── <category>/<skill-name>/
 │       ├── SKILL.md            # portable skill definition
 │       ├── agents/openai.yaml  # Codex metadata
@@ -232,7 +250,7 @@ NOVELFORGE/
 
 - **No environment variables, no `.env`, no accounts.** Everything is file-based; the Python tools run fully offline against paths you pass them.
 - **CLI flags** are the configuration surface of each script (`--strict`, `--json`, `--max-issues`, `--force`, `--check`) — see `python3 scripts/<script>.py --help`.
-- **Host skill-listing budgets:** installing all 104 skills can exceed compact preloaded-listing budgets in some hosts (e.g. 1% in Claude Code, 2% in Codex). Install modularly (router + core categories + only the genre skills your novel needs) or raise the host budget — details in [`docs/COMPATIBILITY.md`](docs/COMPATIBILITY.md).
+- **Host skill-listing budgets:** installing all 105 skills can exceed compact preloaded-listing budgets in some hosts (e.g. 1% in Claude Code, 2% in Codex). Install modularly (router + core categories + only the genre skills your novel needs) or raise the host budget — details in [`docs/COMPATIBILITY.md`](docs/COMPATIBILITY.md).
 
 ## Development
 
@@ -245,17 +263,17 @@ NOVELFORGE/
 
 No dates, no promises — direction and community feedback welcome.
 
-### Recently shipped (v1.1.0)
+### Recently shipped (v1.2.0)
 
-- **Infinite agentic writing loop (`workflow-infinite-writing`)** — unbounded chapter-after-chapter novel production with persistent loop state, per-chapter quality gates, drift sentinels, and explicit stop conditions.
+- **Loop telemetry & drift dashboard (`scripts/loop-report.py`)** — deterministic reporting over long autonomous runs: per-chapter word and quality trends, lost-chapter detection, slop-regression and cadence-flattening signals, and stop-time state in one screen.
+- **Project-calibrated prose baseline (`scripts/prose-baseline.py`)** — anti-slop auditing that learns each novel's own statistical fingerprint (rhythm, dialogue ratio, lexical texture) so intentional style is never flattened by generic pattern rules.
+- **Memory query CLI (`scripts/query-memory.py`)** — a deterministic interface over the 9 JSON indexes for agent loops and author diagnostics: who-knows-what checks, unpaid setups, last-seen gaps, and timeline feasibility from a single command.
+- **Parallel audit fan-out (`workflow-fanout-audit`)** — scaling "find inconsistencies in everything I've written" by splitting the manuscript into independently audited chunks (read-only parallel workers), then consolidating deduped findings plus a whole-manuscript layer into one ranked report.
+- **Submission-grade manuscript export (`scripts/export-manuscript.py`)** — frontmatter-aware EPUB/DOCX assembly from `manuscript/chapters/` following scene-break, title-page, and chapter-numbering conventions.
 
-### Next directions
+### Previously shipped (v1.1.0)
 
-- **Loop telemetry & drift dashboard** — deterministic reporting over long autonomous runs: per-chapter word and quality trends, gate pass rates, drift-sentinel history, and unresolved threads at stop time.
-- **Project-calibrated prose baseline** — anti-slop auditing that learns each novel's own statistical fingerprint (rhythm, dialogue ratio, lexical texture) so intentional style is never flattened by generic pattern rules.
-- **Memory query CLI** — a deterministic interface over the 9 JSON indexes for agent loops and author diagnostics: who-knows-what checks, unpaid setups, trace gaps, and timeline feasibility from a single command.
-- **Parallel audit fan-out** — scaling "find inconsistencies in everything I've written" by splitting the manuscript into independently audited chunks, then consolidating findings into one ranked report.
-- **Submission-grade manuscript export** — frontmatter-aware DOCX/EPUB assembly from `manuscript/chapters/` following scene-break, title-page, and chapter-numbering conventions.
+- **Infinite agentic writing loop (`workflow-infinite-writing`)** — unbounded chapter-after-chapter novel production with persistent loop state (`outlines/write-loop.json`), per-chapter quality gates, drift sentinels, and explicit stop conditions.
 
 ### Ongoing refinements
 
@@ -266,7 +284,7 @@ No dates, no promises — direction and community feedback welcome.
 
 ## Known limitations
 
-- **Listing budgets:** 104 preloaded skill descriptions can exceed compact budgets in some hosts; modular installation is the supported answer ([`docs/COMPATIBILITY.md`](docs/COMPATIBILITY.md)).
+- **Listing budgets:** 105 preloaded skill descriptions can exceed compact budgets in some hosts; modular installation is the supported answer ([`docs/COMPATIBILITY.md`](docs/COMPATIBILITY.md)).
 - **Long autonomous runs need headroom:** the infinite writing loop (`workflow-infinite-writing`) is an agentic loop that performs best in hosts allowing long sequences of tool calls in one session; elsewhere it runs in resumable segments via its persistent loop state (`outlines/write-loop.json`).
 - **Python optional but helpful:** without shell access the deterministic auditors are unavailable; every skill embeds an equivalent manual verification checklist.
 - **Research needs agent web access:** without it, unverified domain facts are labelled `[VERIFY]`/`[INFERENCE]` rather than sourced — never fabricated citations.
@@ -290,7 +308,7 @@ No dates, no promises — direction and community feedback welcome.
 
 - [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) — System layers, memory schema, canon hierarchy, and dependency graph
 - [`docs/USER-GUIDE.md`](docs/USER-GUIDE.md) — Starting novels, importing manuscripts, switching modes, running audits
-- [`docs/EXAMPLES.md`](docs/EXAMPLES.md) — 16 real-world user prompts and how NOVELFORGE executes them
+- [`docs/EXAMPLES.md`](docs/EXAMPLES.md) — 17 real-world user prompts and how NOVELFORGE executes them
 - [`docs/SKILL-CATALOG.md`](docs/SKILL-CATALOG.md) — Generated catalog of every skill
 - [`docs/SKILL-FORMAT.md`](docs/SKILL-FORMAT.md) — Authoring standard for adding new skills
 - [`docs/QUALITY-STANDARDS.md`](docs/QUALITY-STANDARDS.md) — Literary, research, continuity, and anti-slop standards

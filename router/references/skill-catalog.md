@@ -18,7 +18,7 @@
 - [Publishing (`skills/publishing/`)](#publishing-skillspublishing)
 - [Workflows (`skills/workflows/`)](#workflows-skillsworkflows)
 
-Every skill below exists at `skills/<category>/<name>/SKILL.md` (103 specialist skills + `router` = 104 total). Select only the minimal set needed for the active request.
+Every skill below exists at `skills/<category>/<name>/SKILL.md` (104 specialist skills + `router` = 105 total). Select only the minimal set needed for the active request.
 
 ## Foundations (`skills/foundations/`)
 
@@ -197,3 +197,4 @@ Every skill below exists at `skills/<category>/<name>/SKILL.md` (103 specialist 
 | `workflow-complete-novel` | complete and audit an entire novel before final polish/submission |
 | `workflow-continue-writing` | "continue writing from where we left off" — resume seamlessly across sessions |
 | `workflow-infinite-writing` | keep writing until the novel is done, write the whole book, chapter after chapter, write the rest of the novel, infinite writing, agentic writing loop, autonomous writing run, unattended multi-chapter drafting, write the next 10 chapters, finish the draft |
+| `workflow-fanout-audit` | audit the whole manuscript, audit everything at scale, audit all chapters, audit the entire manuscript, check the whole book for inconsistencies, parallel audit, audit 40 chapters, chunk audit, audit after a long writing loop, sweep every chapter for continuity |
