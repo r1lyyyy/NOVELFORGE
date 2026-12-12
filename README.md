@@ -1,10 +1,25 @@
+<div align="center">
+
+<img src="assets/banner.svg" alt="NOVELFORGE — a novel-writing agent skill ecosystem" width="100%">
+
 # NOVELFORGE
 
-**A complete, modular Novel-Writing Agent Skill Ecosystem.**
+**A complete, modular novel-writing skill ecosystem for AI agents.**
+
+[![CI](https://github.com/r1lyyyy/NOVELFORGE/actions/workflows/ci.yml/badge.svg)](https://github.com/r1lyyyy/NOVELFORGE/actions/workflows/ci.yml)
+[![Python](https://img.shields.io/badge/python-3.10%2B-3776AB?logo=python&logoColor=white)](#technology-stack)
+[![Skills](https://img.shields.io/badge/skills-103%20%28102%20%2B%20router%29-161F3E)](#skill-ecosystem-102-specialist-skills--master-router)
+[![Standard](https://img.shields.io/badge/standard-Agent%20Skills-F7C860)](https://agentskills.io)
+[![Release](https://img.shields.io/github/v/release/r1lyyyy/NOVELFORGE?color=D99A2B)](https://github.com/r1lyyyy/NOVELFORGE/releases)
+[![License](https://img.shields.io/badge/license-MIT-D99A2B)](LICENSE)
 
 NOVELFORGE equips any compatible AI agent with **102 specialist skills** and a **Master Router** (103 skills total) across 15 literary, structural, worldbuilding, research, continuity, anti-slop, editing, genre, publishing, and workflow disciplines — backed by a persistent file-based novel memory system and deterministic Python continuity auditors.
 
 > **Fundamental principle:** Your creative intent is the source of truth. NOVELFORGE supplies the expertise, persistent memory, continuity auditing, research discipline, and literary execution — without ever forcing your novel into a generic three-act formula, hero's journey, conventional character arc, or AI-polished voice.
+
+</div>
+
+---
 
 ## Why NOVELFORGE
 
@@ -16,10 +31,13 @@ NOVELFORGE equips any compatible AI agent with **102 specialist skills** and a *
 
 ## Quick start
 
-### Install into your AI agent
+### 1. Install into your AI agent
 
 ```bash
 # Universal skills CLI (auto-detects installed agents)
+npx skills add r1lyyyy/NOVELFORGE
+
+# Or from a local clone
 npx skills add /path/to/NOVELFORGE
 
 # Or manual copy into the shared cross-agent directory (.agents/skills/)
@@ -32,7 +50,9 @@ done
 
 Claude Code users can also install the complete ecosystem or modular category bundles via [`.claude-plugin/marketplace.json`](.claude-plugin/marketplace.json). See [`docs/INSTALLATION.md`](docs/INSTALLATION.md) and [`docs/COMPATIBILITY.md`](docs/COMPATIBILITY.md) for per-agent setup and context-budget tips.
 
-### Initialize a novel project
+> **Tip:** always install **`router/`** alongside your chosen skills — it is what turns plain-language requests into minimal, correctly-ordered skill composition.
+
+### 2. Initialize a novel project
 
 ```bash
 python3 scripts/init-project.py ./my-novel \
@@ -41,9 +61,14 @@ python3 scripts/init-project.py ./my-novel \
   --concept "A harbour archivist discovers her missing brother's signature on a cargo manifest from a sunken freighter."
 ```
 
-Then talk to your agent normally — no skill names required.
+### 3. Talk to your agent normally
+
+No skill names required. See [`docs/USER-GUIDE.md`](docs/USER-GUIDE.md) for a complete walkthrough.
 
 ## What you can ask
+
+<details open>
+<summary><strong>Example prompts (click to collapse)</strong></summary>
 
 - *"Help me write a psychological thriller."*
 - *"Introduce a new character in chapter four who becomes the protagonist's closest friend, secretly betrays them near the end, and eventually dies protecting them."*
@@ -62,6 +87,43 @@ Then talk to your agent normally — no skill names required.
 - *"Make the ending ambiguous but satisfying."*
 
 See [`docs/EXAMPLES.md`](docs/EXAMPLES.md) for how the router composes skills and updates project memory for each of these requests.
+
+</details>
+
+## Architecture overview
+
+```text
++-------------------------------------------------------------------+
+| 1. Master Router (router/)                                        |
+|    Intent -> Operation Type -> Mode -> Minimal Skill Composition  |
++-------------------------------------------------------------------+
+                                |
+                                v
++-------------------------------------------------------------------+
+| 2. Specialist Skill Ecosystem (skills/<category>/<skill-name>/)   |
+|    102 independently loadable skills across 15 categories         |
++-------------------------------------------------------------------+
+                                |
+                                v
++-------------------------------------------------------------------+
+| 3. Shared Schemas, Standards & Templates (shared/, templates/)    |
+|    Controlled vocabularies, JSON schemas, rubrics, starter files  |
++-------------------------------------------------------------------+
+                                |
+                                v
++-------------------------------------------------------------------+
+| 4. Persistent Novel Project Memory (<user-novel>/)                |
+|    Markdown records + synchronized JSON indexes + change logs     |
++-------------------------------------------------------------------+
+                                |
+                                v
++-------------------------------------------------------------------+
+| 5. Deterministic Verification Scripts (scripts/)                  |
+|    Skill validator, project validator, continuity/timeline/prose  |
++-------------------------------------------------------------------+
+```
+
+The router classifies each request along four orthogonal signals — **project state** (greenfield / existing project / import candidate), **operation type** (creation, introduction, development, modification, removal, resolution, retcon, analysis, execution, audit), **creative authority mode** (7 combinable modes from *collaborative* to *ghostwriter*), and **domain & genre** — then loads only the minimal set of skill bodies. Full details: [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md).
 
 ## Skill ecosystem (102 specialist skills + Master Router)
 
@@ -86,13 +148,55 @@ See [`docs/EXAMPLES.md`](docs/EXAMPLES.md) for how the router composes skills an
 
 Browse every skill description in [`docs/SKILL-CATALOG.md`](docs/SKILL-CATALOG.md).
 
+## Persistent novel memory
+
+Every novel lives as an ordinary directory of files your agent reads and writes — no databases, no lock-in:
+
+```text
+my-novel/
+├── PROJECT.md                 # project manifest & status
+├── CREATIVE-BRIEF.md          # your intent and authority preferences
+├── STORY-BIBLE.md             # high-level canon
+├── CANON.md                   # canon rulings & authority hierarchy
+├── STYLE-GUIDE.md             # voice, POV, and prose standards
+├── manuscript/chapters/       # the novel itself
+├── characters/{active,absent,deceased,archive}/
+├── relationships/  plotlines/  events/
+├── world/{geography,history,culture,politics,rules}/
+├── indexes/                   # 9 synchronized JSON indexes
+│   ├── characters.json  relationships.json  plotlines.json
+│   ├── events.json      locations.json      timeline.json
+│   └── knowledge.json   setups.json         world-rules.json
+├── timelines/  research/  continuity/  outlines/  revisions/
+```
+
+The JSON indexes make continuity machine-checkable; the Markdown records keep every fact human-readable and diff-able. [`templates/`](templates/novel-project/PROJECT.md) holds the starter files, and `scripts/init-project.py` scaffolds it all.
+
+## Technology stack
+
+| Layer | Choice | Notes |
+|-------|--------|-------|
+| Skill format | [Agent Skills](https://agentskills.io) (`SKILL.md` + YAML frontmatter) | Portable `name` + `description` only |
+| Skill packaging | `agents/openai.yaml` per skill; `.claude-plugin/marketplace.json` | Codex metadata; Claude Code plugin bundles |
+| Project memory | Plain Markdown + JSON indexes | Diff-able, agent-agnostic, human-editable |
+| Deterministic tooling | **Python 3.10+, standard library only** | Zero third-party dependencies, offline-capable |
+| Tests | Python `unittest` + routing test harness | Continuity regression, adversarial canon, prose audit |
+| CI | GitHub Actions | Validation, links, catalog freshness, routing, tests |
+| License | MIT | Free to use, modify, and build upon |
+
 ## Validation and testing
 
-All validation scripts and tests use Python 3.10+ standard library only:
+All validation scripts and tests use Python 3.10+ standard library only — no installs required:
 
 ```bash
 # Validate all 103 SKILL.md files, frontmatter, links, OpenAI metadata, router, and plugin bundles
 python3 scripts/validate-skills.py --strict
+
+# Check Markdown links and entity cross-references
+python3 scripts/reference-check.py --strict
+
+# Verify the generated catalog and plugin manifests match the skills on disk
+python3 scripts/generate-catalog.py --check
 
 # Run natural-language routing test suite
 python3 scripts/run-routing-tests.py
@@ -100,6 +204,71 @@ python3 scripts/run-routing-tests.py
 # Run complete unit, continuity regression, adversarial canon, and prose audit test suites
 python3 -m unittest discover -s tests -v
 ```
+
+## Project structure
+
+```text
+NOVELFORGE/
+├── router/                     # Master Router skill (natural-language dispatch)
+│   ├── SKILL.md
+│   ├── agents/openai.yaml
+│   └── references/             # routing rules, catalog, workflow composition, conflicts
+├── skills/                     # 102 specialist skills in 15 categories
+│   └── <category>/<skill-name>/
+│       ├── SKILL.md            # portable skill definition
+│       ├── agents/openai.yaml  # Codex metadata
+│       └── references/         # deep-dive playbooks, loaded on demand
+├── shared/                     # canon hierarchy, dependency graph, schemas, rubrics, standards
+├── templates/                  # novel-project scaffold + per-entity record templates
+├── scripts/                    # deterministic validators & auditors (stdlib only)
+├── tests/                      # routing, continuity, adversarial, prose, validator suites
+├── docs/                       # architecture, guides, catalog, standards
+├── .claude-plugin/             # Claude Code plugin marketplace manifest
+└── assets/                     # logo, banner, social preview
+```
+
+## Configuration
+
+- **No environment variables, no `.env`, no accounts.** Everything is file-based; the Python tools run fully offline against paths you pass them.
+- **CLI flags** are the configuration surface of each script (`--strict`, `--json`, `--max-issues`, `--force`, `--check`) — see `python3 scripts/<script>.py --help`.
+- **Host skill-listing budgets:** installing all 103 skills can exceed compact preloaded-listing budgets in some hosts (e.g. 1% in Claude Code, 2% in Codex). Install modularly (router + core categories + only the genre skills your novel needs) or raise the host budget — details in [`docs/COMPATIBILITY.md`](docs/COMPATIBILITY.md).
+
+## Development
+
+1. Read [`CONTRIBUTING.md`](CONTRIBUTING.md), [`docs/SKILL-FORMAT.md`](docs/SKILL-FORMAT.md), and [`docs/QUALITY-STANDARDS.md`](docs/QUALITY-STANDARDS.md).
+2. Author new skills from [`templates/SKILL.template.md`](templates/SKILL.template.md) at `skills/<category>/<skill-name>/SKILL.md` (folder name = skill `name`).
+3. Register the skill in `router/references/skill-catalog.md` and add routing cases in `tests/routing/routing-cases.json`.
+4. Regenerate derived files and run the full verification suite (commands above); everything must exit `0` with zero errors and zero warnings. CI enforces the same gate on every pull request.
+
+## Roadmap
+
+No dates, no promises — direction and community feedback welcome:
+
+- Close remaining coverage gaps in the 37+ genre matrix with additional subgenre specialists.
+- Grow the `references/` playbook library for the most-used skills.
+- Additional worked examples and reference novel projects.
+- Feedback-driven refinement of routing rules and conflict resolution.
+
+## Known limitations
+
+- **Listing budgets:** 103 preloaded skill descriptions can exceed compact budgets in some hosts; modular installation is the supported answer ([`docs/COMPATIBILITY.md`](docs/COMPATIBILITY.md)).
+- **Python optional but helpful:** without shell access the deterministic auditors are unavailable; every skill embeds an equivalent manual verification checklist.
+- **Research needs agent web access:** without it, unverified domain facts are labelled `[VERIFY]`/`[INFERENCE]` rather than sourced — never fabricated citations.
+- **Deterministic ≠ literary:** the auditors catch mechanical continuity and pattern issues; they do not replace human editorial judgment.
+- **Claude.ai** requires uploading zipped skill directories manually (no directory discovery).
+- **Standalone single-skill installs** lose router composition; each skill remains self-contained but you select skills yourself.
+
+## Troubleshooting
+
+| Symptom | Fix |
+|---------|-----|
+| Agent doesn't discover the skills | Check the discovery-path table for your client in [`docs/COMPATIBILITY.md`](docs/COMPATIBILITY.md); verify each `<skill-name>/SKILL.md` exists and `name` matches the folder |
+| "Too many skills" / budget warnings | Install modularly — router + core categories + only needed genre skills (see [Configuration](#configuration)) |
+| `validate-skills.py` reports warnings | Fix per message, then rerun with `--strict`; most issues are description length, missing `Not for ...` clauses, or broken relative links |
+| Catalog / marketplace drift after edits | Run `python3 scripts/generate-catalog.py` to regenerate `docs/SKILL-CATALOG.md` and `.claude-plugin/marketplace.json` |
+| `init-project.py` refuses to scaffold | The target directory is non-empty; use an empty directory or `--force` deliberately |
+| Auditors unavailable | Any environment without Python degrades gracefully — every skill carries a manual checklist over the same indexes |
+| Router picks the wrong skills | Refine the prompt's operation type and mode ("*audit* this chapter", "*you decide* the ending"), or file a routing-test case |
 
 ## Documentation
 
@@ -113,6 +282,16 @@ python3 -m unittest discover -s tests -v
 - [`docs/COMPATIBILITY.md`](docs/COMPATIBILITY.md) — Cross-agent paths, listing budgets, and graceful degradation
 - [`CONTRIBUTING.md`](CONTRIBUTING.md) — Contribution workflow and PR validation checklist
 
+## Contributing
+
+Contributions are welcome — new skills, reference playbooks, routing cases, and tooling. Please read [`CONTRIBUTING.md`](CONTRIBUTING.md) and open an issue first for new skills so overlaps can be resolved early. All interactions follow the [Code of Conduct](CODE_OF_CONDUCT.md); security concerns go to [`SECURITY.md`](SECURITY.md).
+
 ## License
 
-[MIT](LICENSE)
+[MIT](LICENSE) © NOVELFORGE Contributors — free for personal, commercial, and derivative use with attribution preserved.
+
+## Credits & acknowledgements
+
+- Built on the open [Agent Skills](https://agentskills.io) specification and its cross-agent `SKILL.md` convention.
+- Designed for — and tested against — the disclosure budgets of Claude Code, Codex, Gemini CLI, Cursor, Copilot, and the other clients catalogued in [`docs/COMPATIBILITY.md`](docs/COMPATIBILITY.md).
+- Maintained by [@r1lyyyy](https://github.com/r1lyyyy) with thanks to every contributor who sharpens the craft.
