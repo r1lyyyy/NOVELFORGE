@@ -1,0 +1,22 @@
+# Text handling
+* text=auto eol=lf
+*.md text eol=lf
+*.py text eol=lf diff=python
+*.json text eol=lf
+*.yaml text eol=lf
+*.yml text eol=lf
+*.sh text eol=lf
+
+# Windows scripts (none yet, reserved)
+# *.bat text eol=crlf
+
+# Binaries
+*.png binary
+*.jpg binary
+*.gif binary
+*.ico binary
+
+# Linguist: documentation + fixtures
+tests/fixtures/** linguist-documentation
+docs/** linguist-documentation
+*.svg -diff

@@ -1,11 +1,36 @@
+# --- Python ---
 __pycache__/
 *.py[cod]
 *.pyo
+*.egg-info/
 .pytest_cache/
+.mypy_cache/
+.ruff_cache/
 .venv/
 venv/
+
+# --- Editors / OS ---
 .DS_Store
+.DS_Store?
+.AppleDouble
+.LSOverride
+Thumbs.db
+Desktop.ini
 *.swp
 *.swo
+*~
+.idea/
+.vscode/
+
+# --- Environment / secrets ---
+.env
+.env.*
+!.env.example
+
+# --- Build / scratch ---
+build/
+dist/
 .tmp/
+tmp/
 scratch/
+*.log
