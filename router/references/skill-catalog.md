@@ -18,7 +18,7 @@
 - [Publishing (`skills/publishing/`)](#publishing-skillspublishing)
 - [Workflows (`skills/workflows/`)](#workflows-skillsworkflows)
 
-Every skill below exists at `skills/<category>/<name>/SKILL.md` (102 specialist skills + `router` = 103 total). Select only the minimal set needed for the active request.
+Every skill below exists at `skills/<category>/<name>/SKILL.md` (103 specialist skills + `router` = 104 total). Select only the minimal set needed for the active request.
 
 ## Foundations (`skills/foundations/`)
 
@@ -196,3 +196,4 @@ Every skill below exists at `skills/<category>/<name>/SKILL.md` (102 specialist 
 | `workflow-import-manuscript` | ingest an existing draft/manuscript into NOVELFORGE persistent memory without changing prose |
 | `workflow-complete-novel` | complete and audit an entire novel before final polish/submission |
 | `workflow-continue-writing` | "continue writing from where we left off" — resume seamlessly across sessions |
+| `workflow-infinite-writing` | keep writing until the novel is done, write the whole book, chapter after chapter, write the rest of the novel, infinite writing, agentic writing loop, autonomous writing run, unattended multi-chapter drafting, write the next 10 chapters, finish the draft |

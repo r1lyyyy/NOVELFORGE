@@ -9,6 +9,7 @@ You never need to memorize skill names or literary jargon to use NOVELFORGE. Spe
 - [Switching creative authority modes](#switching-creative-authority-modes)
 - [Managing canon, decisions, and retcons](#managing-canon-decisions-and-retcons)
 - [Working across long sessions](#working-across-long-sessions)
+- [Unattended long-run writing](#unattended-long-run-writing)
 - [Customizing style and anti-slop rules](#customizing-style-and-anti-slop-rules)
 - [Running deterministic audits](#running-deterministic-audits)
 - [Troubleshooting](#troubleshooting)
@@ -73,6 +74,14 @@ In any brand-new chat session, simply open your novel workspace and say:
 > *"Continue writing from where we left off."*
 
 `workflow-continue-writing` reads `PROJECT.md`, `CANON.md`, `STYLE-GUIDE.md`, your most recent chapter, active injuries, emotional carryover, active plotlines, and open setups — retrieving only what the next chapter needs so context stays crisp even on a 200,000-word manuscript.
+
+## Unattended long-run writing
+
+When you want the agent to keep going without a prompt per chapter, say:
+
+> *"Keep writing until the novel is finished, chapter after chapter."*
+
+`workflow-infinite-writing` locks a loop contract with you (stop target, safety cap of 50 iterations by default, pre-approved canon actions), derives the remaining arc plan, then runs the full write-chapter pipeline repeatedly — every chapter passes prose, continuity, timeline, and sync gates before the next begins, with deep audits every 5 chapters and reader pulses every 10 to catch voice drift and pacing flatline. The loop's state lives in `outlines/write-loop.json`, so you can interrupt it anytime, close the session, and resume later with *"continue the writing loop"* — or a plain *"continue writing from where we left off"*. It stops cleanly when the story is complete, your chapter/word target is reached, a gate cannot pass, or an unauthorized irreversible action (a death, a retcon) would be required.
 
 ## Customizing style and anti-slop rules
 

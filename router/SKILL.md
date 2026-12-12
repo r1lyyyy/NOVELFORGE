@@ -59,6 +59,7 @@ The central dispatcher for the NOVELFORGE novel-writing ecosystem. It reads natu
 |----------------------|------------------|-----------------|
 | "Help me write a [genre] novel / I have an idea..." | `workflow-start-novel`, `novel-concept-premise`, matching `genre-*` | `creative-brief-intake`, `genre-identity-blending` |
 | "Continue writing from where we left off" | `workflow-continue-writing`, `prose-craft-composition` | `anti-slop-craft`, `continuity-auditing`, `narrative-voice-style` |
+| "Keep writing until the novel is done / write the whole book, chapter after chapter" | `workflow-infinite-writing`, `workflow-write-chapter` | `plot-architecture`, `pacing-and-tension`, `climaxes-and-resolutions`, `anti-slop-craft` |
 | "Write chapter N / draft this scene" | `workflow-write-chapter`, `prose-craft-composition`, `scene-intelligence` | `natural-dialogue-craft`, `anti-slop-craft`, `knowledge-state-tracking` |
 | "Introduce a new character who..." | `character-creation`, `character-introduction` | `character-psychology`, `relationship-architecture`, `plot-architecture`, `foreshadowing-payoff-ledger` |
 | "Kill off [character], make it devastating" | `character-death-legacy`, `human-emotional-realism` | `narrative-events-consequences`, `relationship-evolution`, `knowledge-state-tracking` |
@@ -102,6 +103,6 @@ The router identifies an `introduction` + longitudinal arc planning task across 
 ## Resources
 
 - Read `references/routing-rules.md` for full operation-type decision trees, mode detection, project-state detection, and ambiguity escalation rules.
-- Read `references/skill-catalog.md` for the complete trigger-phrase lookup table across all 102 specialist skills and 15 categories.
+- Read `references/skill-catalog.md` for the complete trigger-phrase lookup table across all 103 specialist skills and 15 categories.
 - Read `references/workflow-composition.md` for multi-skill sequencing patterns, staged context loading, and dynamic pivot rules.
 - Read `references/conflict-resolution.md` when two skills claim overlapping responsibility or when user instructions, canon, research, and genre conventions collide.

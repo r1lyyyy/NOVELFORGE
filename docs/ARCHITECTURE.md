@@ -35,7 +35,7 @@ Five non-negotiable principles govern every component:
                                 v
 +-------------------------------------------------------------------+
 | 2. Specialist Skill Ecosystem (skills/<category>/<skill-name>/)   |
-|    102 independently loadable skills across 15 categories         |
+|    103 independently loadable skills across 15 categories         |
 +-------------------------------------------------------------------+
                                 |
                                 v
@@ -71,7 +71,7 @@ Five non-negotiable principles govern every component:
 
 ## Skill taxonomy
 
-NOVELFORGE organizes **102 specialist skills** plus **1 master router** (103 total) across 15 domain categories:
+NOVELFORGE organizes **103 specialist skills** plus **1 master router** (104 total) across 15 domain categories:
 
 | Category | Directory | Count | Core responsibility |
 |----------|-----------|------:|---------------------|
@@ -89,7 +89,7 @@ NOVELFORGE organizes **102 specialist skills** plus **1 master router** (103 tot
 | Editing | `skills/editing/` | 6 | Developmental/structural edit, line/prose edit, copyedit/proofread, targeted scene/chapter revision, manuscript audit, revision planning |
 | Genre | `skills/genre/` | 21 | Specialist craft and reader contracts across 37+ genres and subgenres |
 | Publishing | `skills/publishing/` | 5 | Formatting/ebook/print prep, pitch/synopsis/blurbs, query/submission packages, publishing paths strategy, series bible production |
-| Workflows | `skills/workflows/` | 7 | End-to-end orchestration for starting, continuing, drafting chapters, character lifecycles, revising chapters, importing manuscripts, completing novels |
+| Workflows | `skills/workflows/` | 8 | End-to-end orchestration for starting, continuing, drafting chapters, character lifecycles, revising chapters, importing manuscripts, completing novels, and unattended infinite-loop drafting |
 
 ## Persistent novel project memory
 
