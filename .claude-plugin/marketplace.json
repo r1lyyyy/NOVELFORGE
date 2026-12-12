@@ -10,7 +10,7 @@
     {
       "name": "novelforge",
       "source": "./",
-      "description": "Complete NOVELFORGE novel-writing ecosystem: master router plus all 102 specialist skills across 15 categories.",
+      "description": "Complete NOVELFORGE novel-writing ecosystem: master router plus all 103 specialist skills across 15 categories.",
       "strict": false,
       "skills": [
         "./router",
@@ -113,6 +113,7 @@
         "./skills/workflows/workflow-complete-novel",
         "./skills/workflows/workflow-continue-writing",
         "./skills/workflows/workflow-import-manuscript",
+        "./skills/workflows/workflow-infinite-writing",
         "./skills/workflows/workflow-revise-chapter",
         "./skills/workflows/workflow-start-novel",
         "./skills/workflows/workflow-write-chapter"
@@ -344,6 +345,7 @@
         "./skills/workflows/workflow-complete-novel",
         "./skills/workflows/workflow-continue-writing",
         "./skills/workflows/workflow-import-manuscript",
+        "./skills/workflows/workflow-infinite-writing",
         "./skills/workflows/workflow-revise-chapter",
         "./skills/workflows/workflow-start-novel",
         "./skills/workflows/workflow-write-chapter"

@@ -1,6 +1,6 @@
 # NOVELFORGE Skills Directory
 
-NOVELFORGE organizes **102 specialist skills** across 15 domain categories. Every skill lives in its own portable directory (`skills/<category>/<skill-name>/SKILL.md`) and is dispatched automatically by [`router/SKILL.md`](../router/SKILL.md).
+NOVELFORGE organizes **103 specialist skills** across 15 domain categories. Every skill lives in its own portable directory (`skills/<category>/<skill-name>/SKILL.md`) and is dispatched automatically by [`router/SKILL.md`](../router/SKILL.md).
 
 | Category | Directory | Count | Focus |
 |----------|-----------|------:|-------|
@@ -18,6 +18,6 @@ NOVELFORGE organizes **102 specialist skills** across 15 domain categories. Ever
 | Editing | [`editing/`](editing/README.md) | 6 | Developmental/structural edit, line/prose edit, copyedit/proofread, targeted revision, manuscript audit, revision planning |
 | Genre | [`genre/`](genre/README.md) | 21 | Specialist craft across 37+ genres and subgenres |
 | Publishing | [`publishing/`](publishing/README.md) | 5 | Formatting/ebook/print prep, pitch/synopsis/blurbs, query packages, publishing paths strategy, series bible production |
-| Workflows | [`workflows/`](workflows/README.md) | 7 | End-to-end pipelines for starting, continuing, drafting, character lifecycles, revising, importing, and completing novels |
+| Workflows | [`workflows/`](workflows/README.md) | 8 | End-to-end pipelines for starting, continuing, drafting, character lifecycles, revising, importing, completing, and unattended infinite-loop drafting of novels |
 
 See [`docs/SKILL-CATALOG.md`](../docs/SKILL-CATALOG.md) for the complete generated catalog with descriptions.

@@ -253,5 +253,21 @@
     "expected_all": ["anti-ai-pattern-revision"],
     "expected_any": ["anti-slop-craft", "line-and-prose-edit"],
     "forbidden": ["series-architecture"]
+  },
+  {
+    "id": "combo.16.infinite-writing-loop",
+    "kind": "workflow",
+    "prompt": "Keep writing until the novel is finished, chapter after chapter, without stopping for my input.",
+    "expected_all": ["workflow-infinite-writing"],
+    "expected_any": ["workflow-write-chapter", "anti-slop-craft", "continuity-auditing"],
+    "forbidden": ["workflow-revise-chapter", "novel-concept-premise"]
+  },
+  {
+    "id": "combo.17.autonomous-rest-of-book",
+    "kind": "workflow",
+    "prompt": "Write the rest of the book in one autonomous run and take the manuscript to 80,000 words.",
+    "expected_all": ["workflow-infinite-writing"],
+    "expected_any": ["workflow-write-chapter", "anti-slop-craft", "continuity-auditing"],
+    "forbidden": ["workflow-import-manuscript"]
   }
 ]

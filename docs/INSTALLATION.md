@@ -36,7 +36,7 @@ npx skills add /path/to/NOVELFORGE -a cursor -g
 
 ## Local install script (copy into any agent directory)
 
-From inside your cloned NOVELFORGE repository, copy the router and all 102 specialist skills into your target agent's skills folder:
+From inside your cloned NOVELFORGE repository, copy the router and all 103 specialist skills into your target agent's skills folder:
 
 ```bash
 # Shared cross-agent location (works with Codex, Gemini CLI, Antigravity, Cursor, Copilot, OpenCode)
@@ -84,7 +84,7 @@ NOVELFORGE ships a validated [`.claude-plugin/marketplace.json`](../.claude-plug
 # Add local or remote marketplace
 claude plugin marketplace add /path/to/NOVELFORGE
 
-# Install everything (router + all 102 specialist skills)
+# Install everything (router + all 103 specialist skills)
 claude plugin install novelforge@novelforge
 
 # Or install modular category bundles

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Workflow: Infinite Writing Loop"
+  short_description: "Loop chapter drafting until the novel is done"
+  default_prompt: "Use $workflow-infinite-writing to keep writing chapter after chapter with quality gates, drift sentinels, and stop conditions until the novel is complete."

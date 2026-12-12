@@ -124,3 +124,11 @@ These examples demonstrate how ordinary user requests — using zero skill names
 - **Operation:** `resolution`
 - **Skills loaded:** `climaxes-and-resolutions` -> `irony-ambiguity-restraint` -> `reader-experience-diagnostics` -> `theme-and-meaning`
 - **What happens:** Resolves the core emotional/thematic question cleanly while leaving a specific external outcome or moral judgment intentionally open (`canon_status: deliberately_ambiguous`), ensuring readers feel invited to reflect rather than cheated of an answer.
+
+## 16. Unattended drafting until the novel is finished
+
+**User says:** *"Keep writing until the novel is finished, chapter after chapter."*
+
+- **Operation:** `execution` · **Mode:** `autonomous` or `ghostwriter`
+- **Skills loaded:** `workflow-infinite-writing` -> `workflow-write-chapter` (per iteration) -> `plot-architecture` / `pacing-and-tension` (arc plan) -> `anti-slop-craft` + `continuity-auditing` (gates) -> `climaxes-and-resolutions` (stop condition)
+- **What happens:** Locks a loop contract (stop target, guardrails, pre-authorizations) into `outlines/write-loop.json`, derives the remaining arc plan, then iterates the full write-chapter pipeline chapter after chapter — every iteration re-reads state from records, passes four quality gates, and syncs all indexes before the next chapter. Deep audits every 5 chapters and reader pulses every 10 catch voice drift and pacing flatline; irreversible canon actions pause the loop for authorization; the loop ends cleanly with an exit report when the story is complete, the target is reached, the safety cap trips, or a gate cannot pass.
