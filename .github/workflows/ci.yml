@@ -1,0 +1,44 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate-and-test:
+    name: Validate & test (Python ${{ matrix.python-version }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.10", "3.11", "3.12", "3.13"]
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Validate skills, resources, and plugin manifests (strict)
+        run: python3 scripts/validate-skills.py --strict
+
+      - name: Check Markdown links and entity cross-references (strict)
+        run: python3 scripts/reference-check.py --strict
+
+      - name: Verify generated catalog and manifests are current
+        run: python3 scripts/generate-catalog.py --check
+
+      - name: Run natural-language routing tests
+        run: python3 scripts/run-routing-tests.py
+
+      - name: Run unit, continuity, adversarial, and prose test suites
+        run: python3 -m unittest discover -s tests -v
