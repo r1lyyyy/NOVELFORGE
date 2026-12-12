@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="NOVELFORGE logo">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#141B38"/>
+      <stop offset="1" stop-color="#1B2547"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F7C860"/>
+      <stop offset="1" stop-color="#D99A2B"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="56" fill="url(#bg)"/>
+  <rect x="8" y="8" width="240" height="240" rx="56" fill="none" stroke="#2A3760" stroke-width="2"/>
+
+  <!-- anvil base -->
+  <path d="M64 196 L192 196 L184 212 L72 212 Z" fill="#2A3760"/>
+  <path d="M96 184 L160 184 L168 196 L88 196 Z" fill="#37466F"/>
+
+  <!-- quill nib over anvil -->
+  <path d="M128 44 C150 76 158 104 150 132 C146 148 136 158 128 162 C120 158 110 148 106 132 C98 104 106 76 128 44 Z"
+        fill="url(#gold)"/>
+  <path d="M128 52 L128 150" stroke="#141B38" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="128" cy="156" r="9" fill="#141B38"/>
+  <circle cx="128" cy="156" r="4.5" fill="#F7C860"/>
+
+  <!-- forge sparks -->
+  <circle cx="82" cy="96" r="6" fill="#E2683C" opacity="0.9"/>
+  <circle cx="178" cy="90" r="4.5" fill="#F7C860" opacity="0.85"/>
+  <circle cx="168" cy="60" r="3" fill="#E2683C" opacity="0.7"/>
+  <circle cx="88" cy="58" r="2.6" fill="#F7C860" opacity="0.6"/>
+</svg>
