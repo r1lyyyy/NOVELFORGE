@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions & skill usage help
+    url: https://github.com/r1lyyyy/NOVELFORGE/discussions
+    description: Ask how to install, route, or extend NOVELFORGE before opening an issue.
+  - name: Documentation
+    url: https://github.com/r1lyyyy/NOVELFORGE/tree/main/docs
+    description: Installation, compatibility, architecture, quality standards, and the full skill catalog.
