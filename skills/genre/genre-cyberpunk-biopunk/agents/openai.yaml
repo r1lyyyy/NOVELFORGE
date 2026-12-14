@@ -1,0 +1,4 @@
+interface:
+  display_name: "Genre: Cyberpunk & Biopunk"
+  short_description: "Cyberpunk, biopunk, solarpunk, and climate-fiction craft"
+  default_prompt: "Use $genre-cyberpunk-biopunk to craft socio-technical stakes, bodily costs, and lived street or ecological texture."

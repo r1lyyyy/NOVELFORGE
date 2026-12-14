@@ -10,11 +10,12 @@
     {
       "name": "novelforge",
       "source": "./",
-      "description": "Complete NOVELFORGE novel-writing ecosystem: master router plus all 104 specialist skills across 15 categories.",
+      "description": "Complete NOVELFORGE novel-writing ecosystem: master router plus all 114 specialist skills across 15 categories.",
       "strict": false,
       "skills": [
         "./router",
         "./skills/foundations/creative-brief-intake",
+        "./skills/foundations/creative-director-autonomy",
         "./skills/foundations/genre-identity-blending",
         "./skills/foundations/novel-concept-premise",
         "./skills/foundations/novel-roadmap-scope",
@@ -58,6 +59,7 @@
         "./skills/prose/anti-ai-pattern-revision",
         "./skills/prose/anti-slop-craft",
         "./skills/prose/description-atmosphere-tone",
+        "./skills/prose/literary-style-dna",
         "./skills/prose/narrative-voice-style",
         "./skills/prose/prose-craft-composition",
         "./skills/prose/voice-differentiation",
@@ -67,6 +69,7 @@
         "./skills/dialogue/natural-dialogue-craft",
         "./skills/research/domain-research-protocol",
         "./skills/research/historical-period-accuracy",
+        "./skills/research/literary-analysis-inspiration",
         "./skills/research/research-to-canon-integration",
         "./skills/continuity/canon-management",
         "./skills/continuity/change-impact-analysis",
@@ -85,7 +88,9 @@
         "./skills/editing/targeted-scene-chapter-revision",
         "./skills/genre/genre-action-adventure",
         "./skills/genre/genre-contemporary-domestic",
+        "./skills/genre/genre-cozy-slice-of-life",
         "./skills/genre/genre-crime-noir",
+        "./skills/genre/genre-cyberpunk-biopunk",
         "./skills/genre/genre-dystopian-post-apocalyptic",
         "./skills/genre/genre-espionage",
         "./skills/genre/genre-experimental",
@@ -101,7 +106,9 @@
         "./skills/genre/genre-romance",
         "./skills/genre/genre-satire-comedy",
         "./skills/genre/genre-science-fiction",
+        "./skills/genre/genre-speculative-hybrid",
         "./skills/genre/genre-tragedy",
+        "./skills/genre/genre-urban-contemporary-fantasy",
         "./skills/genre/genre-western",
         "./skills/genre/genre-ya-coming-of-age",
         "./skills/publishing/manuscript-formatting-prep",
@@ -112,9 +119,12 @@
         "./skills/workflows/workflow-character-lifecycle",
         "./skills/workflows/workflow-complete-novel",
         "./skills/workflows/workflow-continue-writing",
+        "./skills/workflows/workflow-editorial-board",
         "./skills/workflows/workflow-fanout-audit",
         "./skills/workflows/workflow-import-manuscript",
         "./skills/workflows/workflow-infinite-writing",
+        "./skills/workflows/workflow-manage-series",
+        "./skills/workflows/workflow-planning-studio",
         "./skills/workflows/workflow-revise-chapter",
         "./skills/workflows/workflow-start-novel",
         "./skills/workflows/workflow-write-chapter"
@@ -136,6 +146,7 @@
       "strict": false,
       "skills": [
         "./skills/foundations/creative-brief-intake",
+        "./skills/foundations/creative-director-autonomy",
         "./skills/foundations/genre-identity-blending",
         "./skills/foundations/novel-concept-premise",
         "./skills/foundations/novel-roadmap-scope",
@@ -227,6 +238,7 @@
         "./skills/prose/anti-ai-pattern-revision",
         "./skills/prose/anti-slop-craft",
         "./skills/prose/description-atmosphere-tone",
+        "./skills/prose/literary-style-dna",
         "./skills/prose/narrative-voice-style",
         "./skills/prose/prose-craft-composition",
         "./skills/prose/voice-differentiation"
@@ -252,6 +264,7 @@
       "skills": [
         "./skills/research/domain-research-protocol",
         "./skills/research/historical-period-accuracy",
+        "./skills/research/literary-analysis-inspiration",
         "./skills/research/research-to-canon-integration"
       ]
     },
@@ -302,7 +315,9 @@
       "skills": [
         "./skills/genre/genre-action-adventure",
         "./skills/genre/genre-contemporary-domestic",
+        "./skills/genre/genre-cozy-slice-of-life",
         "./skills/genre/genre-crime-noir",
+        "./skills/genre/genre-cyberpunk-biopunk",
         "./skills/genre/genre-dystopian-post-apocalyptic",
         "./skills/genre/genre-espionage",
         "./skills/genre/genre-experimental",
@@ -318,7 +333,9 @@
         "./skills/genre/genre-romance",
         "./skills/genre/genre-satire-comedy",
         "./skills/genre/genre-science-fiction",
+        "./skills/genre/genre-speculative-hybrid",
         "./skills/genre/genre-tragedy",
+        "./skills/genre/genre-urban-contemporary-fantasy",
         "./skills/genre/genre-western",
         "./skills/genre/genre-ya-coming-of-age"
       ]
@@ -345,9 +362,12 @@
         "./skills/workflows/workflow-character-lifecycle",
         "./skills/workflows/workflow-complete-novel",
         "./skills/workflows/workflow-continue-writing",
+        "./skills/workflows/workflow-editorial-board",
         "./skills/workflows/workflow-fanout-audit",
         "./skills/workflows/workflow-import-manuscript",
         "./skills/workflows/workflow-infinite-writing",
+        "./skills/workflows/workflow-manage-series",
+        "./skills/workflows/workflow-planning-studio",
         "./skills/workflows/workflow-revise-chapter",
         "./skills/workflows/workflow-start-novel",
         "./skills/workflows/workflow-write-chapter"

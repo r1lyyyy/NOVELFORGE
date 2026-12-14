@@ -12,6 +12,7 @@ The Prose category owns the sentence layer and its integrity: composition craft,
 | `anti-slop-craft` | Detection and removal of generic AI-flavoured writing: stock images, inflation, forced profundity, filters. | manuscript, `revisions/notes-*.md` |
 | `anti-ai-pattern-revision` | Structural de-uniformising: template paragraphs, rhetorical tics, formulaic endings — rebuilt, not synonym-swapped. | manuscript, `revisions/notes-*.md` |
 | `voice-differentiation` | Per-character speech/thought fingerprints; blind-attribution discipline; narration/dialogue wall. | `STYLE-GUIDE.md` voice signatures |
+| `literary-style-dna` | Bespoke novel Style DNA: literary movement synthesis, sentence architecture, atmospheric register, and `scripts/prose-baseline.py` fingerprinting. | `STYLE-GUIDE.md`, `continuity/prose-baseline.json` |
 
 ## Typical composition
 

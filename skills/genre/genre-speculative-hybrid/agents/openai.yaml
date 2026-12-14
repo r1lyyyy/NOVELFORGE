@@ -1,0 +1,4 @@
+interface:
+  display_name: "Genre: Speculative Hybrids & Weird"
+  short_description: "Slipstream, New Weird, science-fantasy, and alt-history"
+  default_prompt: "Use $genre-speculative-hybrid to unify blended speculative engines with coherent tone and logic."

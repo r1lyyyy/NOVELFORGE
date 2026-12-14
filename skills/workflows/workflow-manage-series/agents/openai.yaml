@@ -1,0 +1,4 @@
+interface:
+  display_name: "Series & Universe Workflow"
+  short_description: "Multi-book scaffolding, handoffs, and cross-book audits"
+  default_prompt: "Use $workflow-manage-series to scaffold, sync, and audit continuity across a multi-book series."

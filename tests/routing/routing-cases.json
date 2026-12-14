@@ -540,5 +540,159 @@
     "forbidden": [
       "workflow-revise-chapter"
     ]
+  },
+  {
+    "id": "combo.20.creative-director-autonomy",
+    "kind": "foundations",
+    "prompt": "Act as Creative Director, take bold creative risks, run a self-criticism loop, and make this story less predictable.",
+    "expected_all": [
+      "creative-director-autonomy"
+    ],
+    "expected_any": [
+      "workflow-infinite-writing",
+      "workflow-editorial-board",
+      "creative-brief-intake"
+    ],
+    "forbidden": [
+      "copyedit-and-proofread"
+    ]
+  },
+  {
+    "id": "combo.21.literary-style-dna",
+    "kind": "prose",
+    "prompt": "Define a distinctive Style DNA blending minimalist realism and modernist interiority, and check our prose baseline.",
+    "expected_all": [
+      "literary-style-dna"
+    ],
+    "expected_any": [
+      "narrative-voice-style",
+      "interiority-free-indirect"
+    ],
+    "forbidden": [
+      "query-submission-packages"
+    ]
+  },
+  {
+    "id": "combo.22.literary-analysis-inspiration",
+    "kind": "research",
+    "prompt": "Run comparative literary analysis on mentor texts and perform research-to-story translation for fresh mythology symbolism.",
+    "expected_all": [
+      "literary-analysis-inspiration"
+    ],
+    "expected_any": [
+      "imagery-metaphor-symbolism",
+      "theme-and-meaning",
+      "domain-research-protocol"
+    ],
+    "forbidden": [
+      "genre-western"
+    ]
+  },
+  {
+    "id": "combo.23.editorial-board-seven-pass",
+    "kind": "workflow",
+    "prompt": "Convene the multi-agent editorial board to run a full 7-pass edit and blind manuscript review across the novel.",
+    "expected_all": [
+      "workflow-editorial-board"
+    ],
+    "expected_any": [
+      "developmental-structural-edit",
+      "reader-experience-diagnostics"
+    ],
+    "forbidden": [
+      "workflow-start-novel"
+    ]
+  },
+  {
+    "id": "combo.24.non-destructive-planning-studio",
+    "kind": "workflow",
+    "prompt": "Enter non-destructive planning mode with the plot simulator and ending laboratory to explore alternative plot branches without touching canon.",
+    "expected_all": [
+      "workflow-planning-studio"
+    ],
+    "expected_any": [
+      "plot-architecture",
+      "climaxes-and-resolutions"
+    ],
+    "forbidden": [
+      "workflow-write-chapter"
+    ]
+  },
+  {
+    "id": "combo.25.manage-multi-book-series",
+    "kind": "workflow",
+    "prompt": "Initialize a multi-book series workspace, handle the sequel handoff, and run a cross-book continuity audit.",
+    "expected_all": [
+      "workflow-manage-series"
+    ],
+    "expected_any": [
+      "series-architecture",
+      "continuity-auditing"
+    ],
+    "forbidden": [
+      "genre-romance"
+    ]
+  },
+  {
+    "id": "combo.26.cyberpunk-biopunk-clifi",
+    "kind": "genre",
+    "prompt": "Develop a biopunk and cyberpunk novel about body modification debt and corporate dystopia in a flooded climate-fiction city.",
+    "expected_all": [
+      "genre-cyberpunk-biopunk"
+    ],
+    "expected_any": [
+      "genre-science-fiction",
+      "fictional-systems-rules"
+    ],
+    "forbidden": [
+      "genre-cozy-slice-of-life"
+    ]
+  },
+  {
+    "id": "combo.27.cozy-slice-of-life",
+    "kind": "genre",
+    "prompt": "Write a cozy fantasy slice-of-life novel about a low-stakes restorative bakery and found community.",
+    "expected_all": [
+      "genre-cozy-slice-of-life"
+    ],
+    "expected_any": [
+      "genre-fantasy",
+      "scene-intelligence",
+      "description-atmosphere-tone"
+    ],
+    "forbidden": [
+      "genre-horror-gothic"
+    ]
+  },
+  {
+    "id": "combo.28.urban-contemporary-fantasy",
+    "kind": "genre",
+    "prompt": "Build an urban fantasy paranormal noir novel with hidden world magic colliding with modern city surveillance.",
+    "expected_all": [
+      "genre-urban-contemporary-fantasy"
+    ],
+    "expected_any": [
+      "genre-crime-noir",
+      "fictional-systems-rules"
+    ],
+    "forbidden": [
+      "genre-western"
+    ]
+  },
+  {
+    "id": "combo.29.speculative-hybrid-new-weird",
+    "kind": "genre",
+    "prompt": "Craft a New Weird slipstream science-fantasy hybrid with an alternative history divergence point.",
+    "expected_all": [
+      "genre-speculative-hybrid"
+    ],
+    "expected_any": [
+      "genre-fantasy",
+      "world-consistency-integration",
+      "genre-identity-blending"
+    ],
+    "forbidden": [
+      "genre-western"
+    ]
   }
 ]

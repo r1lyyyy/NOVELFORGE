@@ -71,13 +71,17 @@ Designs multi-volume fiction — duologies, trilogies, long sagas, detective/pro
 
 ## Verification
 
-- **Automated (when project directories and Python are available):** Run `python3 scripts/validate-project.py <project-dir>` and `python3 scripts/continuity-audit.py <project-dir>` on each volume directory, checking that shared IDs match and series-level setups are explicitly documented.
+- **Automated (when project directories and Python are available):** Run `python3 scripts/series-audit.py <series-dir> --strict` (or `python3 scripts/verify-workflow.py <series-dir> --stage series --strict`) across all registered volumes, checking cross-book character survival, trait invariants, world rules, chronology, and `scope: "series"` setups.
 - **Manual fallback checklist:**
   1. Series topology is explicitly chosen and fits the story's real dramatic weight (no forced trilogy stretch).
   2. Book 1 (and every middle book) has its own complete dramatic question and irreversible payoff.
   3. Cross-volume secrets, setups, cast status/aging, and relationship carryover are mapped with consistent immutable IDs.
   4. Locked prior-volume canon is explicitly separated from provisional future-volume plans (`tentative_canon`).
   5. Sequel re-entry relies on dramatic friction rather than summary infodumps.
+
+## Resources
+
+- Read `references/multi-book-arc-blueprints.md` for duology, trilogy, episodic, and interconnected-standalone structural contracts and cross-volume setup discipline.
 
 ## Related skills
 

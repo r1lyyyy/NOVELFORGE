@@ -51,7 +51,7 @@ The central dispatcher for the NOVELFORGE novel-writing ecosystem. It reads natu
 4. **Select minimal skills.** Map intent to primary category owner(s) + supporting craft/genre/continuity skills using the dispatch tables below and `references/skill-catalog.md`. Resolve overlaps via `references/conflict-resolution.md`.
 5. **Order and execute (progressive disclosure).** Read only the chosen `skills/<category>/<name>/SKILL.md` files (and their `references/` strictly on demand). Compose using `references/workflow-composition.md`:
    `Intake/Canon -> Research (if needed) -> Design/Architecture -> Execution (Prose/Dialogue) -> Anti-Slop & Continuity Audit -> Memory Sync`.
-6. **Announce and verify.** Briefly note which capabilities/checks are active when helpful (without forcing jargon on the user), execute the work, sync affected records, and run deterministic checks when Python and a project directory are available.
+6. **Enforce tools, checkpoint, and verify.** Follow `references/tool-enforcement.md`: query indexes via `scripts/query-memory.py` instead of bulk-loading directories, checkpoint multi-step work via `scripts/workflow-state.py`, keep parallel subagents read-only, and run `scripts/verify-workflow.py <project> --stage <plan|draft|revise|publish|series>` before handoff.
 
 ## Fast dispatch by user intent
 
@@ -76,8 +76,14 @@ The central dispatcher for the NOVELFORGE novel-writing ecosystem. It reads natu
 | "Research police investigations in 1990s Chicago" | `domain-research-protocol`, `historical-period-accuracy` | `research-to-canon-integration` |
 | "Find inconsistencies in everything I've written so far" | `continuity-auditing`, `timeline-chronology`, `knowledge-state-tracking` | `workflow-import-manuscript` (if unindexed), `foreshadowing-payoff-ledger` |
 | "Audit the whole manuscript / audit 40 chapters at scale" | `workflow-fanout-audit`, `continuity-auditing` | `timeline-chronology`, `knowledge-state-tracking`, `anti-slop-craft` |
+| "Run an editorial board / 7-pass edit / blind critical review" | `workflow-editorial-board`, `developmental-structural-edit` | `line-and-prose-edit`, `copyedit-and-proofread`, `reader-experience-diagnostics` |
+| "Brainstorm / simulate plot branches / test endings without changing canon" | `workflow-planning-studio`, `plot-architecture` | `novel-concept-premise`, `climaxes-and-resolutions`, `scene-intelligence` |
+| "Start or audit a multi-book series / sequel handoff" | `workflow-manage-series`, `series-architecture` | `series-bible-production`, `continuity-auditing`, `timeline-chronology` |
+| "You decide / take bold creative risks / drive the story autonomously" | `creative-director-autonomy`, `plot-architecture` | `workflow-infinite-writing`, `theme-and-meaning` |
+| "Build a distinctive literary voice / Style DNA / minimalist or modernist style" | `literary-style-dna`, `narrative-voice-style` | `prose-craft-composition`, `irony-ambiguity-restraint` |
+| "Analyze a mentor text / turn research into story ideas / find inspiration" | `literary-analysis-inspiration`, `domain-research-protocol` | `theme-and-meaning`, `research-to-canon-integration` |
 | "Change [established canon fact]" (retcon) | `canon-management`, `change-impact-analysis` | `targeted-scene-chapter-revision`, `continuity-auditing` |
-| "Prepare query letter / blurb / manuscript formatting" | `query-submission-packages` / `pitch-synopsis-blurbs` / `manuscript-formatting-prep` | `publishing-paths-strategy` |
+| "Export EPUB / DOCX / print HTML / interactive edition / query letter" | `manuscript-formatting-prep` / `query-submission-packages` / `pitch-synopsis-blurbs` | `publishing-paths-strategy` |
 
 ## Multi-skill composition example
 
@@ -104,6 +110,7 @@ The router identifies an `introduction` + longitudinal arc planning task across 
 ## Resources
 
 - Read `references/routing-rules.md` for full operation-type decision trees, mode detection, project-state detection, and ambiguity escalation rules.
-- Read `references/skill-catalog.md` for the complete trigger-phrase lookup table across all 104 specialist skills and 15 categories.
+- Read `references/skill-catalog.md` for the complete trigger-phrase lookup table across all 114 specialist skills and 15 categories.
 - Read `references/workflow-composition.md` for multi-skill sequencing patterns, staged context loading, and dynamic pivot rules.
+- Read `references/tool-enforcement.md` for mandatory tool selection, verification gates, checkpointing, file integrity, and multi-agent delegation authority.
 - Read `references/conflict-resolution.md` when two skills claim overlapping responsibility or when user instructions, canon, research, and genre conventions collide.

@@ -35,7 +35,7 @@ Five non-negotiable principles govern every component:
                                 v
 +-------------------------------------------------------------------+
 | 2. Specialist Skill Ecosystem (skills/<category>/<skill-name>/)   |
-|    104 independently loadable skills across 15 categories         |
+|    114 independently loadable skills across 15 categories         |
 +-------------------------------------------------------------------+
                                 |
                                 v
@@ -71,7 +71,7 @@ Five non-negotiable principles govern every component:
 
 ## Skill taxonomy
 
-NOVELFORGE organizes **104 specialist skills** plus **1 master router** (105 total) across 15 domain categories:
+NOVELFORGE organizes **114 specialist skills** plus **1 master router** (115 total) across 15 domain categories:
 
 | Category | Directory | Count | Core responsibility |
 |----------|-----------|------:|---------------------|

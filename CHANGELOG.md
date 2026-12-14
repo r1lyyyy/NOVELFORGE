@@ -2,6 +2,24 @@
 
 All notable changes to NOVELFORGE are documented in this file.
 
+## [2.0.0] - 2026-12-14
+
+### Added
+
+- **Autonomous Creative Intelligence (`creative-director-autonomy`, `literary-style-dna`):** Creative Decision Engine for evaluating competing narrative directions, taking calculated literary risks, running a pre-commit Self-Criticism Loop, and defining/enforcing bespoke novel Style DNA paired with `scripts/prose-baseline.py`.
+- **Multi-Agent Literary Studio & 7-Pass Editorial Board (`workflow-editorial-board`):** 9-role studio authority hierarchy (single-writer orchestrator, read-only parallel specialist reviewers, blind Critical Reader without Story Bible access, Continuity Editor factual veto) executing the full 7-pass editing pipeline with persistent checkpointing.
+- **Non-Destructive Planning Studio (`workflow-planning-studio`, `scripts/outline-sync.py`):** Dedicated planning mode (Concept Explorer, Story Possibility Engine, Plot Simulator, Ending Laboratory, Story Stress Tester) operating in `outlines/sandbox/` (`canon_status: proposed`) without contaminating canon, plus deterministic outline-to-draft sync reporting.
+- **Multi-Book Series & Shared Universe Suite (`workflow-manage-series`, `templates/series-project/`, `scripts/init-series.py`, `scripts/series-audit.py`):** Two-tier master/local canon architecture, volume handoff protocol, publication-vs-chronological ordering, and cross-book continuity auditing (dead-character reappearance, trait/birth-year drift, world-rule conflicts, series-scoped setups).
+- **Literary Research & Inspiration Engine (`literary-analysis-inspiration`, `scripts/research-audit.py`):** Mentor-text mechanism deconstruction, Combinatorial Originality Matrix, 7-lever Research-to-Story Translation, and deterministic dossier/citation/`[VERIFY]` auditing.
+- **Workflow Reliability & Strict Tool Enforcement (`router/references/tool-enforcement.md`, `scripts/workflow-state.py`, `scripts/verify-workflow.py`):** Persistent task-state checkpointing (`outlines/workflow-state.json`) for session recovery and a unified stage-aware verification gate (`--stage plan|draft|revise|publish|series`).
+- **Expanded Genre & Literary Craft Coverage:** Four new subgenre specialists (`genre-cyberpunk-biopunk`, `genre-cozy-slice-of-life`, `genre-urban-contemporary-fantasy`, `genre-speculative-hybrid`) plus deep-dive playbooks for typesetting/distribution, multi-book arc blueprints, literary movements/registers, and experimental formats.
+- **Full Digital & Print Production (`scripts/export-manuscript.py`):** Added print-ready CSS `@page` HTML (`--trim-size 5x8|5.5x8.5|6x9|letter`), responsive `interactive-html` digital reader (TOC, light/sepia/dark themes, font controls, progress bar), clean `markdown`, DOCX Standard Manuscript Format (`--profile submission|trade`), automatic `front-matter/` and `back-matter/` assembly, and `--strict-preflight` draft-marker blocking.
+- **Expanded Test Coverage:** New unit tests for `init-project.py`, `init-series.py`, `series-audit.py`, `research-audit.py`, `outline-sync.py`, `workflow-state.py`, `verify-workflow.py`, and upgraded `export-manuscript.py`, plus 10 new routing test cases (44/44 passing).
+
+### Changed
+
+- Specialist skill count is now **114 + router = 115** across 15 categories; catalog, marketplace manifest, router, and docs updated accordingly.
+
 ## [1.2.0] - 2026-12-12
 
 ### Added

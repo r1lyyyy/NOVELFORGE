@@ -1,0 +1,4 @@
+interface:
+  display_name: "Literary Analysis & Inspiration"
+  short_description: "Mentor-text analysis, inspiration, and research-to-story"
+  default_prompt: "Use $literary-analysis-inspiration to analyze literary precedents and translate discoveries into original story fuel."

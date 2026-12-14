@@ -7,13 +7,14 @@
 **A complete, modular novel-writing skill ecosystem for AI agents.**
 
 [![CI](https://github.com/r1lyyyy/NOVELFORGE/actions/workflows/ci.yml/badge.svg)](https://github.com/r1lyyyy/NOVELFORGE/actions/workflows/ci.yml)
+[![Website](https://img.shields.io/badge/site-Liquid%20Glass%20v2.0-0071E3)](https://r1lyyyy.github.io/NOVELFORGE/)
 [![Python](https://img.shields.io/badge/python-3.10%2B-3776AB?logo=python&logoColor=white)](#technology-stack)
-[![Skills](https://img.shields.io/badge/skills-105%20%28104%20%2B%20router%29-161F3E)](#skill-ecosystem-104-specialist-skills--master-router)
+[![Skills](https://img.shields.io/badge/skills-115%20%28114%20%2B%20router%29-161F3E)](#skill-ecosystem-114-specialist-skills--master-router)
 [![Standard](https://img.shields.io/badge/standard-Agent%20Skills-F7C860)](https://agentskills.io)
 [![Release](https://img.shields.io/github/v/release/r1lyyyy/NOVELFORGE?color=D99A2B)](https://github.com/r1lyyyy/NOVELFORGE/releases)
 [![License](https://img.shields.io/badge/license-MIT-D99A2B)](LICENSE)
 
-NOVELFORGE equips any compatible AI agent with **104 specialist skills** and a **Master Router** (105 skills total) across 15 literary, structural, worldbuilding, research, continuity, anti-slop, editing, genre, publishing, and workflow disciplines — backed by a persistent file-based novel memory system and deterministic Python continuity auditors.
+NOVELFORGE equips any compatible AI agent with **114 specialist skills** and a **Master Router** (115 skills total) across 15 literary, structural, worldbuilding, research, continuity, anti-slop, editing, genre, publishing, and workflow disciplines — backed by a persistent file-based novel & series memory system and deterministic Python verification and publishing tools.
 
 > **Fundamental principle:** Your creative intent is the source of truth. NOVELFORGE supplies the expertise, persistent memory, continuity auditing, research discipline, and literary execution — without ever forcing your novel into a generic three-act formula, hero's journey, conventional character arc, or AI-polished voice.
 
@@ -102,7 +103,7 @@ See [`docs/EXAMPLES.md`](docs/EXAMPLES.md) for how the router composes skills an
                                 v
 +-------------------------------------------------------------------+
 | 2. Specialist Skill Ecosystem (skills/<category>/<skill-name>/)   |
-|    104 independently loadable skills across 15 categories         |
+|    114 independently loadable skills across 15 categories         |
 +-------------------------------------------------------------------+
                                 |
                                 v
@@ -126,26 +127,26 @@ See [`docs/EXAMPLES.md`](docs/EXAMPLES.md) for how the router composes skills an
 
 The router classifies each request along four orthogonal signals — **project state** (greenfield / existing project / import candidate), **operation type** (creation, introduction, development, modification, removal, resolution, retcon, analysis, execution, audit), **creative authority mode** (7 combinable modes from *collaborative* to *ghostwriter*), and **domain & genre** — then loads only the minimal set of skill bodies. Full details: [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md).
 
-## Skill ecosystem (104 specialist skills + Master Router)
+## Skill ecosystem (114 specialist skills + Master Router)
 
 | Category | Count | Highlights |
 |----------|------:|------------|
-| [`router/`](router/SKILL.md) | 1 | Natural-language intent, 10 operation types, 7 creative modes, staged composition, conflict resolution |
-| [`skills/foundations/`](skills/foundations/README.md) | 6 | Premise, creative brief intake, genre blending, theme, scope/roadmaps, series architecture |
+| [`router/`](router/SKILL.md) | 1 | Natural-language intent, 10 operation types, 7 creative modes, staged composition, strict tool/delegation enforcement |
+| [`skills/foundations/`](skills/foundations/README.md) | 7 | Premise, creative brief intake, **creative director autonomy**, genre blending, theme, scope/roadmaps, series architecture |
 | [`skills/characters/`](skills/characters/README.md) | 11 | Creation, psychology, introduction, arcs, voice, secrets, physical state, absence/return, death/legacy, POV reliability, human emotional realism |
 | [`skills/relationships/`](skills/relationships/README.md) | 5 | Independent relationship records, organic evolution, betrayal/loyalty, power/toxic dynamics, group dynamics & triangles |
 | [`skills/plot/`](skills/plot/README.md) | 8 | Plot architecture, multi-strand braiding, mystery/suspense/intrigue, twists/reversals, setups/payoffs ledger, narrative consequences, climaxes/endings, scene intelligence |
 | [`skills/structure/`](skills/structure/README.md) | 5 | Optional structural frameworks, nonlinear/experimental forms, multi-POV, pacing/tension, reader diagnostics |
 | [`skills/worldbuilding/`](skills/worldbuilding/README.md) | 6 | Geography/places, history/lore, society/culture, politics/economy, fictional systems/rules, world consistency |
-| [`skills/prose/`](skills/prose/README.md) | 6 | Prose composition, narrative voice/style, description/atmosphere, **anti-slop craft**, **anti-AI-pattern revision**, voice differentiation |
+| [`skills/prose/`](skills/prose/README.md) | 7 | Prose composition, narrative voice/style, **literary Style DNA**, description/atmosphere, **anti-slop craft**, **anti-AI-pattern revision**, voice differentiation |
 | [`skills/dialogue/`](skills/dialogue/README.md) | 4 | Natural dialogue, subtext/arguments/confrontations, group staging, dialect & multilingual speech |
-| [`skills/research/`](skills/research/README.md) | 3 | 5-tier source-verified domain research, historical period accuracy, research-to-canon integration |
+| [`skills/research/`](skills/research/README.md) | 4 | 5-tier source-verified domain research, historical period accuracy, research-to-canon integration, **literary analysis & inspiration** |
 | [`skills/continuity/`](skills/continuity/README.md) | 5 | 7-level canon hierarchy, continuity auditing, character knowledge tracking, timeline chronology, change-impact analysis |
 | [`skills/literary-techniques/`](skills/literary-techniques/README.md) | 4 | Imagery/metaphor/symbolism, irony/ambiguity/restraint, interiority/free indirect discourse, framing/epistolary/intertext |
 | [`skills/editing/`](skills/editing/README.md) | 6 | Developmental/structural edit, line/prose edit, copyedit/proofread, surgical chapter revision, manuscript audit, revision planning |
-| [`skills/genre/`](skills/genre/README.md) | 21 | Dedicated craft across 37+ genres: literary, contemporary/domestic, crime/noir, mystery/detective, psychological/legal/medical thrillers, espionage, horror/gothic, sci-fi/cyberpunk, dystopian/post-apocalyptic, fantasy/epic/dark, magical realism, historical/biographical, romance/romantic suspense, political/war, action/adventure, YA/coming-of-age, satire/comedy, tragedy, western, experimental |
-| [`skills/publishing/`](skills/publishing/README.md) | 5 | Manuscript/ebook/print formatting, titles/loglines/synopses/blurbs, query packages, publishing paths strategy, series bible production |
-| [`skills/workflows/`](skills/workflows/README.md) | 9 | Start novel, write chapter, character lifecycle, revise chapter, import existing manuscript, complete novel, continue writing, **infinite agentic writing loop**, **parallel fan-out audit** |
+| [`skills/genre/`](skills/genre/README.md) | 25 | Dedicated craft across 45+ genres & subgenres: literary, contemporary/domestic, crime/noir, mystery/detective, psychological/legal/medical thrillers, espionage, horror/gothic, sci-fi, **cyberpunk/biopunk/solarpunk/cli-fi**, dystopian/post-apocalyptic, fantasy, **urban/contemporary fantasy**, **cozy/slice-of-life**, **speculative hybrids/New Weird/alt-history**, magical realism, historical/biographical, romance, political/war, action/adventure, YA/coming-of-age, satire/comedy, tragedy, western, experimental |
+| [`skills/publishing/`](skills/publishing/README.md) | 5 | Manuscript/ebook/print/interactive HTML formatting, titles/loglines/synopses/blurbs, query packages, publishing paths strategy, series bible production |
+| [`skills/workflows/`](skills/workflows/README.md) | 12 | Start novel, write chapter, character lifecycle, revise chapter, import manuscript, complete novel, continue writing, infinite writing loop, parallel fan-out audit, **editorial board 7-pass pipeline**, **non-destructive planning studio**, **multi-book series management** |
 
 Browse every skill description in [`docs/SKILL-CATALOG.md`](docs/SKILL-CATALOG.md).
 
@@ -190,7 +191,7 @@ The JSON indexes make continuity machine-checkable; the Markdown records keep ev
 All validation scripts and tests use Python 3.10+ standard library only — no installs required:
 
 ```bash
-# Validate all 105 SKILL.md files, frontmatter, links, OpenAI metadata, router, and plugin bundles
+# Validate all 115 SKILL.md files, frontmatter, links, OpenAI metadata, router, and plugin bundles
 python3 scripts/validate-skills.py --strict
 
 # Check Markdown links and entity cross-references
@@ -232,7 +233,7 @@ NOVELFORGE/
 │   ├── SKILL.md
 │   ├── agents/openai.yaml
 │   └── references/             # routing rules, catalog, workflow composition, conflicts
-├── skills/                     # 104 specialist skills in 15 categories
+├── skills/                     # 114 specialist skills in 15 categories
 │   └── <category>/<skill-name>/
 │       ├── SKILL.md            # portable skill definition
 │       ├── agents/openai.yaml  # Codex metadata
@@ -250,7 +251,7 @@ NOVELFORGE/
 
 - **No environment variables, no `.env`, no accounts.** Everything is file-based; the Python tools run fully offline against paths you pass them.
 - **CLI flags** are the configuration surface of each script (`--strict`, `--json`, `--max-issues`, `--force`, `--check`) — see `python3 scripts/<script>.py --help`.
-- **Host skill-listing budgets:** installing all 105 skills can exceed compact preloaded-listing budgets in some hosts (e.g. 1% in Claude Code, 2% in Codex). Install modularly (router + core categories + only the genre skills your novel needs) or raise the host budget — details in [`docs/COMPATIBILITY.md`](docs/COMPATIBILITY.md).
+- **Host skill-listing budgets:** installing all 115 skills can exceed compact preloaded-listing budgets in some hosts (e.g. 1% in Claude Code, 2% in Codex). Install modularly (router + core categories + only the genre skills your novel needs) or raise the host budget — details in [`docs/COMPATIBILITY.md`](docs/COMPATIBILITY.md).
 
 ## Development
 
@@ -284,7 +285,7 @@ No dates, no promises — direction and community feedback welcome.
 
 ## Known limitations
 
-- **Listing budgets:** 105 preloaded skill descriptions can exceed compact budgets in some hosts; modular installation is the supported answer ([`docs/COMPATIBILITY.md`](docs/COMPATIBILITY.md)).
+- **Listing budgets:** 115 preloaded skill descriptions can exceed compact budgets in some hosts; modular installation is the supported answer ([`docs/COMPATIBILITY.md`](docs/COMPATIBILITY.md)).
 - **Long autonomous runs need headroom:** the infinite writing loop (`workflow-infinite-writing`) is an agentic loop that performs best in hosts allowing long sequences of tool calls in one session; elsewhere it runs in resumable segments via its persistent loop state (`outlines/write-loop.json`).
 - **Python optional but helpful:** without shell access the deterministic auditors are unavailable; every skill embeds an equivalent manual verification checklist.
 - **Research needs agent web access:** without it, unverified domain facts are labelled `[VERIFY]`/`[INFERENCE]` rather than sourced — never fabricated citations.

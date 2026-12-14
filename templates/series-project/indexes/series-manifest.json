@@ -1,0 +1,7 @@
+{
+  "schema": 1,
+  "series_id": "{{SERIES_SLUG}}",
+  "title": "{{SERIES_TITLE}}",
+  "primary_genre": "{{PRIMARY_GENRE}}",
+  "books": []
+}

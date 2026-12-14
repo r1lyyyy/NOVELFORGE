@@ -1,6 +1,6 @@
 # Genre Skills (`skills/genre/`)
 
-The Genre category provides specialist craft, reader promises, and pitfall maps across 37+ genres and subgenres. Genre skills supply expectations and techniques — they never force conventions onto a story that deliberately subverts them; subversion is flagged as intentional in project notes so audits honour it.
+The Genre category provides specialist craft, reader promises, and pitfall maps across 45+ genres and subgenres. Genre skills supply expectations and techniques — they never force conventions onto a story that deliberately subverts them; subversion is flagged as intentional in project notes so audits honour it.
 
 ## Skills in this category
 
@@ -27,6 +27,10 @@ The Genre category provides specialist craft, reader promises, and pitfall maps 
 | `genre-tragedy` | Tragic arcs, fused flaw, inevitability, catharsis or its refusal |
 | `genre-western` | Frontier, neo-western, revisionist western |
 | `genre-experimental` | Formal constraint, conceptual forms, anti-plot engines |
+| `genre-cyberpunk-biopunk` | Cyberpunk, biopunk, solarpunk, post-cyberpunk, climate fiction (cli-fi) |
+| `genre-cozy-slice-of-life` | Cozy fiction, cozy fantasy, slice-of-life, low-stakes restorative stories |
+| `genre-urban-contemporary-fantasy` | Urban fantasy, hidden-world contemporary fantasy, paranormal noir, modern mythic |
+| `genre-speculative-hybrid` | Slipstream, weird fiction, New Weird, science-fantasy, alternative history |
 
 ## Typical composition
 

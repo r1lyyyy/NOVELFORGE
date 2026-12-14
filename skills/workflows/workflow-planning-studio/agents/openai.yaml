@@ -1,0 +1,4 @@
+interface:
+  display_name: "Non-Destructive Planning Studio"
+  short_description: "Outlining, plot simulation, ending lab, and stress tests"
+  default_prompt: "Use $workflow-planning-studio to explore plot possibilities, simulate consequences, and architect chapters non-destructively."

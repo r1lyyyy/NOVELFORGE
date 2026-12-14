@@ -15,6 +15,9 @@ The Workflows category contains the end-to-end pipelines that orchestrate the sp
 | `workflow-complete-novel` | Completion | Full audit → decision gates → dependency-ordered passes → final report |
 | `workflow-infinite-writing` | Autonomous long runs | Loop contract → chapter-after-chapter write-chapter iterations → drift sentinels & quality gates → stop conditions → exit report |
 | `workflow-fanout-audit` | Scaled verification | Partition into chunks → parallel audit waves (read-only workers) → whole-manuscript layer → dedupe/merge → ranked report |
+| `workflow-editorial-board` | Multi-agent 7-pass edit | Persistent checkpointing → read-only specialist reviewers & blind Critical Reader → Creative Director arbitration → 7-pass editing pipeline → verified handoff |
+| `workflow-planning-studio` | Non-destructive planning | Concept Explorer, Possibility Engine, Plot Simulator, Ending Lab, Stress Tester in `outlines/sandbox/` (`proposed`) → explicit promotion & `outline-sync.py` |
+| `workflow-manage-series` | Multi-book series | `init-series.py` scaffolding → two-tier master/local canon → volume handoffs → cross-book `series-audit.py` verification |
 
 ## Typical composition
 

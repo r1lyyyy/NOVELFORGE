@@ -61,9 +61,10 @@ Owns the presentation layer: turning a finished manuscript into a clean, profess
 
 - **Automated (when Python and a project exist):**
   ```bash
-  python3 scripts/reference-check.py <project-dir>
+  python3 scripts/verify-workflow.py <project-dir> --stage publish --strict
+  python3 scripts/export-manuscript.py <project-dir> --format epub --strict-preflight
   ```
-  Front/back matter files linked; formatting log present.
+  Front/back matter files linked; export succeeds with zero unresolved draft markers.
 - **Manual checklist:**
   - Work performed on a dated copy; draft untouched.
   - Target requirements checked (or convention source recorded); applied exactly.
@@ -73,6 +74,10 @@ Owns the presentation layer: turning a finished manuscript into a clean, profess
   - Third-party quotations flagged for rights.
   - Semantic structure preserved for conversion; no visual hacks.
   - Formatting log delivered: conventions, sources, deviations, remaining target-specific steps.
+
+## Resources
+
+- Read `references/typesetting-and-distribution.md` for format profiles (EPUB 3, Standard Manuscript Format DOCX, print-ready CSS `@page` HTML, interactive HTML, Markdown), front/back matter assembly, and pre-release distribution checklists.
 
 ## Related skills
 

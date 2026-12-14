@@ -1,0 +1,4 @@
+interface:
+  display_name: "Editorial Board & Studio"
+  short_description: "Multi-agent editorial board and 7-pass editing pipeline"
+  default_prompt: "Use $workflow-editorial-board to convene specialist reviewers and run the 7-pass editing pipeline."

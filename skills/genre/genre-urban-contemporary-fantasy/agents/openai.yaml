@@ -1,0 +1,4 @@
+interface:
+  display_name: "Genre: Urban & Contemporary Fantasy"
+  short_description: "Urban fantasy, hidden worlds, and modern mythic fiction"
+  default_prompt: "Use $genre-urban-contemporary-fantasy to blend structured magic and mythic factions with modern city realism."

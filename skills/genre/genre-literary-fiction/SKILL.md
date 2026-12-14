@@ -87,6 +87,10 @@ Owns the reader contract, architectural restraint, psychological complexity, and
   2. Chapter and scene endings trust implication and negative space instead of spelling out emotional takeaways.
   3. Interiority stays tethered to concrete sensory, material, and social detail rather than floating in abstraction.
   4. Pacing derives pressure from accumulating consequence, contradiction, or shifting perception—not inert repetition and not unearned melodrama.
+
+## Resources
+
+- Read `references/literary-registers-and-voices.md` when calibrating minimalism, modernism, naturalism, postmodernism, surrealism, existentialism, autofiction, or campus/philosophical registers.
   5. Intentional departures from quiet realism (explicit plot engines, comic satire, moral directness) documented in `CREATIVE-BRIEF.md` are fully preserved.
 
 ## Related skills

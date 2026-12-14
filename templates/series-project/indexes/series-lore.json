@@ -1,0 +1,5 @@
+{
+  "schema": 1,
+  "series_id": "{{SERIES_SLUG}}",
+  "rules": []
+}

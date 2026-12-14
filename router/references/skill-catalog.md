@@ -18,7 +18,7 @@
 - [Publishing (`skills/publishing/`)](#publishing-skillspublishing)
 - [Workflows (`skills/workflows/`)](#workflows-skillsworkflows)
 
-Every skill below exists at `skills/<category>/<name>/SKILL.md` (104 specialist skills + `router` = 105 total). Select only the minimal set needed for the active request.
+Every skill below exists at `skills/<category>/<name>/SKILL.md` (114 specialist skills + `router` = 115 total). Select only the minimal set needed for the active request.
 
 ## Foundations (`skills/foundations/`)
 
@@ -30,6 +30,7 @@ Every skill below exists at `skills/<category>/<name>/SKILL.md` (104 specialist 
 | `theme-and-meaning` | theme, moral question, philosophical undercurrent, thematic counter-arguments, avoiding preachy morals |
 | `novel-roadmap-scope` | novel length/scope, planning roadmap, architect vs pantser vs hybrid planning, milestone sizing |
 | `series-architecture` | book series, trilogy, standalone vs interconnected volumes, multi-book arcs, cross-book continuity |
+| `creative-director-autonomy` | creative director, autonomous creative decisions, take creative risks, self-criticism loop, you decide, bolder less predictable story, narrative instinct |
 
 ## Characters (`skills/characters/`)
 
@@ -101,6 +102,7 @@ Every skill below exists at `skills/<category>/<name>/SKILL.md` (104 specialist 
 | `anti-slop-craft` | "feels AI-generated", clichés, stock metaphors, forced profundity, overexplaining, inflated adjectives/adverbs, generic emotion, repetitive three-part lists |
 | `anti-ai-pattern-revision` | deep structural rewrite of uniform syntax, triads, antithesis tics, tidy conversations, formulaic endings (includes script check) |
 | `voice-differentiation` | characters all sound the same, differentiating narrator and character speech/thought fingerprints |
+| `literary-style-dna` | style DNA, literary movement, modernism, postmodernism, minimalism, naturalism, surrealism, existentialism, distinctive authorial identity, prose baseline |
 
 ## Dialogue (`skills/dialogue/`)
 
@@ -118,6 +120,7 @@ Every skill below exists at `skills/<category>/<name>/SKILL.md` (104 specialist 
 | `domain-research-protocol` | research law, policing, medicine, science, military, psychology, economics, occupations, architecture, primary source verification, how police investigations actually work |
 | `historical-period-accuracy` | period accuracy (e.g., 1990s Chicago, 1890s London), anachronism check, material culture, social history |
 | `research-to-canon-integration` | integrating factual research smoothly, flagging canon-vs-fact conflicts without overriding deliberate fiction |
+| `literary-analysis-inspiration` | literary analysis, mentor text deconstruction, comparative literature, creative inspiration, mythology symbolism research, research-to-story translation, original story ideas |
 
 ## Continuity (`skills/continuity/`)
 
@@ -174,6 +177,10 @@ Every skill below exists at `skills/<category>/<name>/SKILL.md` (104 specialist 
 | `genre-tragedy` | tragedy, classical/modern tragic arc, fatal flaw, inevitability, catharsis |
 | `genre-western` | western, frontier fiction, neo-western, revisionist western |
 | `genre-experimental` | experimental fiction, avant-garde, formal constraint, anti-plot, conceptual form |
+| `genre-cyberpunk-biopunk` | cyberpunk, biopunk, solarpunk, post-cyberpunk, climate fiction, cli-fi, body modification, corporate dystopia |
+| `genre-cozy-slice-of-life` | cozy fiction, cozy fantasy, slice-of-life, low-stakes restorative story, found community, bookshop/bakery/tavern novel |
+| `genre-urban-contemporary-fantasy` | urban fantasy, contemporary fantasy, hidden world magic, paranormal noir, modern mythic folkloric fantasy |
+| `genre-speculative-hybrid` | slipstream, weird fiction, New Weird, science-fantasy, alternative history, speculative genre hybrid |
 
 ## Publishing (`skills/publishing/`)
 
@@ -198,3 +205,6 @@ Every skill below exists at `skills/<category>/<name>/SKILL.md` (104 specialist 
 | `workflow-continue-writing` | "continue writing from where we left off" — resume seamlessly across sessions |
 | `workflow-infinite-writing` | keep writing until the novel is done, write the whole book, chapter after chapter, write the rest of the novel, infinite writing, agentic writing loop, autonomous writing run, unattended multi-chapter drafting, write the next 10 chapters, finish the draft |
 | `workflow-fanout-audit` | audit the whole manuscript, audit everything at scale, audit all chapters, audit the entire manuscript, check the whole book for inconsistencies, parallel audit, audit 40 chapters, chunk audit, audit after a long writing loop, sweep every chapter for continuity |
+| `workflow-editorial-board` | editorial board, multi-agent literary studio, 7-pass edit, full editing pipeline, blind manuscript review, independent critical review, delegate specialist reviewers |
+| `workflow-planning-studio` | planning mode, non-destructive planning, plot simulator, ending laboratory, story stress tester, story possibility engine, explore alternative plot branches, outline sync |
+| `workflow-manage-series` | manage a multi-book series, initialize series, sequel handoff, shared universe, cross-book continuity audit, series manifest, prequel/parallel chronology |

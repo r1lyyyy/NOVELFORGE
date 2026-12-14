@@ -12,6 +12,7 @@ The **Foundations** category turns anything from a one-sentence spark to a 200-p
 | `theme-and-meaning` | Builds live thematic questions, steelmanned moral arguments and counter-arguments, philosophical undercurrents, and organic motif alignment without didactic preaching. |
 | `novel-roadmap-scope` | Calibrates novel length and structural weight while adapting milestone roadmaps to architect, pantser/discovery, or headlamp/hybrid workflows. |
 | `series-architecture` | Plans multi-book topologies, Book 1 closure vs macro momentum, cast carryover, cross-volume secrets, and shared series canon boundaries. |
+| `creative-director-autonomy` | Operates as an accountable Creative Director: evaluates competing directions, takes calculated literary risks, spots latent memory opportunities, and runs a pre-commit Self-Criticism Loop while respecting locked canon. |
 
 ## Typical composition order
 

@@ -1,56 +1,80 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="NOVELFORGE — A Novel-Writing Agent Skill Ecosystem">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 380" width="1280" height="380" role="img" aria-label="NOVELFORGE 2.0 — Autonomous Literary Production System">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#101731"/>
-      <stop offset="0.6" stop-color="#161F3E"/>
-      <stop offset="1" stop-color="#1B2547"/>
+    <linearGradient id="canvas" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F6F8FC"/>
+      <stop offset="50%" stop-color="#EEF4FD"/>
+      <stop offset="100%" stop-color="#F4F2FA"/>
     </linearGradient>
-    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#F7C860"/>
-      <stop offset="1" stop-color="#D99A2B"/>
-    </linearGradient>
-    <radialGradient id="glow" cx="0.5" cy="0.42" r="0.55">
-      <stop offset="0" stop-color="#F7C860" stop-opacity="0.10"/>
-      <stop offset="1" stop-color="#F7C860" stop-opacity="0"/>
+    <radialGradient id="orbA" cx="22%" cy="28%" r="45%">
+      <stop offset="0%" stop-color="#BFDFFF" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#BFDFFF" stop-opacity="0"/>
     </radialGradient>
+    <radialGradient id="orbB" cx="78%" cy="68%" r="48%">
+      <stop offset="0%" stop-color="#D7D2FF" stop-opacity="0.58"/>
+      <stop offset="100%" stop-color="#D7D2FF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glassCard" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.86"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.56"/>
+    </linearGradient>
+    <linearGradient id="glassStroke" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="50%" stop-color="#CBD9EE" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#94A3B8" stop-opacity="0.25"/>
+    </linearGradient>
+    <linearGradient id="bluePill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#228BFF"/>
+      <stop offset="100%" stop-color="#0071E3"/>
+    </linearGradient>
+    <filter id="softShadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="18" stdDeviation="24" flood-color="#0F172A" flood-opacity="0.08"/>
+    </filter>
   </defs>
 
-  <rect width="1200" height="630" fill="url(#bg)"/>
-  <rect width="1200" height="630" fill="url(#glow)"/>
+  <!-- Daylight Liquid Glass Canvas -->
+  <rect width="1280" height="380" rx="28" fill="url(#canvas)"/>
+  <rect width="1280" height="380" rx="28" fill="url(#orbA)"/>
+  <rect width="1280" height="380" rx="28" fill="url(#orbB)"/>
 
-  <!-- faint ruled "manuscript" lines -->
-  <g stroke="#26335C" stroke-width="1" opacity="0.5">
-    <line x1="90" y1="120" x2="1110" y2="120"/>
-    <line x1="90" y1="170" x2="1110" y2="170"/>
-    <line x1="90" y1="470" x2="1110" y2="470"/>
-    <line x1="90" y1="520" x2="1110" y2="520"/>
+  <!-- Primary Translucent Glass Panel -->
+  <g filter="url(#softShadow)">
+    <rect x="44" y="38" width="1192" height="304" rx="26" fill="url(#glassCard)" stroke="url(#glassStroke)" stroke-width="1.5"/>
+  </g>
+  <!-- Top specular edge -->
+  <line x1="78" y1="39.5" x2="1202" y2="39.5" stroke="#FFFFFF" stroke-width="2" opacity="0.9"/>
+
+  <!-- Left: Logo Mark -->
+  <g transform="translate(88, 108)">
+    <rect x="0" y="0" width="140" height="140" rx="34" fill="#FFFFFF" fill-opacity="0.82" stroke="#D5E3F5" stroke-width="1.5"/>
+    <path d="M70 24 C84 46 90 65 84 82 C81 91 75 96 70 98 C65 96 59 91 56 82 C50 65 56 46 70 24 Z" fill="#0F172A"/>
+    <path d="M70 32 L70 84" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round"/>
+    <circle cx="70" cy="85" r="6.5" fill="url(#bluePill)"/>
+    <circle cx="70" cy="85" r="2.6" fill="#FFFFFF"/>
+    <path d="M38 110 C52 104 88 104 102 110" fill="none" stroke="#94A3B8" stroke-width="3.2" stroke-linecap="round" opacity="0.6"/>
+    <path d="M46 119 C58 114 82 114 94 119" fill="none" stroke="#0071E3" stroke-width="3.2" stroke-linecap="round" opacity="0.85"/>
   </g>
 
-  <!-- logo mark -->
-  <g transform="translate(600 208) scale(1.05) translate(-128 -128)">
-    <path d="M64 196 L192 196 L184 212 L72 212 Z" fill="#2A3760"/>
-    <path d="M96 184 L160 184 L168 196 L88 196 Z" fill="#37466F"/>
-    <path d="M128 44 C150 76 158 104 150 132 C146 148 136 158 128 162 C120 158 110 148 106 132 C98 104 106 76 128 44 Z" fill="url(#gold)"/>
-    <path d="M128 52 L128 150" stroke="#141B38" stroke-width="6" stroke-linecap="round"/>
-    <circle cx="128" cy="156" r="9" fill="#141B38"/>
-    <circle cx="128" cy="156" r="4.5" fill="#F7C860"/>
-    <circle cx="82" cy="96" r="6" fill="#E2683C" opacity="0.9"/>
-    <circle cx="178" cy="90" r="4.5" fill="#F7C860" opacity="0.85"/>
-    <circle cx="168" cy="60" r="3" fill="#E2683C" opacity="0.7"/>
-    <circle cx="88" cy="58" r="2.6" fill="#F7C860" opacity="0.6"/>
-  </g>
+  <!-- Center: Crisp Typography -->
+  <g transform="translate(264, 114)" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', system-ui, sans-serif">
+    <rect x="0" y="-12" width="104" height="28" rx="14" fill="url(#bluePill)"/>
+    <text x="52" y="7" text-anchor="middle" font-size="13" font-weight="600" fill="#FFFFFF">Version 2.0</text>
 
-  <!-- wordmark -->
-  <text x="600" y="382" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="92" letter-spacing="14" fill="#F3EDE2">NOVELFORGE</text>
-  <text x="600" y="440" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-style="italic" letter-spacing="1" fill="#B9C3E0">A Novel-Writing Agent Skill Ecosystem</text>
+    <text x="0" y="66" font-size="58" font-weight="700" letter-spacing="-1.8" fill="#0F172A">NOVELFORGE</text>
+    <text x="0" y="106" font-size="21" font-weight="400" fill="#475569">Autonomous literary production for AI agents.</text>
 
-  <!-- stat chips -->
-  <g font-family="Menlo, 'SF Mono', Consolas, monospace" font-size="22" fill="#F3EDE2">
-    <rect x="292" y="500" width="176" height="52" rx="26" fill="#1E2A4F" stroke="#37466F"/>
-    <text x="380" y="533" text-anchor="middle" fill="#F7C860">102 skills</text>
-    <rect x="492" y="500" width="200" height="52" rx="26" fill="#1E2A4F" stroke="#37466F"/>
-    <text x="592" y="533" text-anchor="middle" fill="#F7C860">15 categories</text>
-    <rect x="716" y="500" width="192" height="52" rx="26" fill="#1E2A4F" stroke="#37466F"/>
-    <text x="812" y="533" text-anchor="middle" fill="#F7C860">1 master router</text>
+    <!-- Optical Glass Pills -->
+    <g transform="translate(0, 132)" font-size="13.5" font-weight="500" fill="#1E293B">
+      <rect x="0" y="0" width="174" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.78" stroke="#D2DFEE"/>
+      <text x="87" y="21.5" text-anchor="middle">115 Modular Skills</text>
+
+      <rect x="186" y="0" width="184" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.78" stroke="#D2DFEE"/>
+      <text x="278" y="21.5" text-anchor="middle">9-Role Editorial Board</text>
+
+      <rect x="382" y="0" width="186" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.78" stroke="#D2DFEE"/>
+      <text x="475" y="21.5" text-anchor="middle">Multi-Book Series Sync</text>
+
+      <rect x="580" y="0" width="196" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.78" stroke="#D2DFEE"/>
+      <text x="678" y="21.5" text-anchor="middle">EPUB · DOCX · Print · Web</text>
+    </g>
   </g>
 </svg>

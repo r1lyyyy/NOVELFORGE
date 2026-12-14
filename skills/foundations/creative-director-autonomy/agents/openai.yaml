@@ -1,0 +1,4 @@
+interface:
+  display_name: "Creative Director Autonomy"
+  short_description: "Autonomous creative direction, risk, and self-criticism"
+  default_prompt: "Use $creative-director-autonomy to evaluate competing directions and make bold, canon-safe creative decisions."

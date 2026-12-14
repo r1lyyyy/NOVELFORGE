@@ -1,0 +1,4 @@
+interface:
+  display_name: "Genre: Cozy & Slice-of-Life"
+  short_description: "Cozy fantasy, slice-of-life, and low-stakes narrative craft"
+  default_prompt: "Use $genre-cozy-slice-of-life to craft warm, grounded low-stakes arcs with real micro-tension."

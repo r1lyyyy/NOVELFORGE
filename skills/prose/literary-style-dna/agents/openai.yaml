@@ -1,0 +1,4 @@
+interface:
+  display_name: "Literary Style DNA"
+  short_description: "Bespoke Style DNA, literary movements, and voice baselines"
+  default_prompt: "Use $literary-style-dna to define and enforce a distinctive literary Style DNA for this novel."

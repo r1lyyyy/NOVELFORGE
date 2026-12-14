@@ -66,6 +66,10 @@ Owns the radical contract: fiction where form is the argument. The experimental 
   Constitution, blueprints, and setups linked; exception log current.
 - **Manual:** purpose sentence exists and still describes the work; constitution written and honoured (exceptions logged); reader contract designed and findable; machinery blueprinted; form-content friction productive; legibility budget charted; no device without purpose.
 
+## Resources
+
+- Read `references/experimental-formats-playbook.md` for annotated/footnote novels, documentary collage, Oulipian constraints, ergodic/hypertext digital layouts, and polyphonic forms.
+
 ## Related skills
 
 - `$nonlinear-experimental-structure`: Owns nonlinear arrangement of conventional scenes.
